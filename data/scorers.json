@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T02:54:38.586Z",
+  "lastUpdated": "2026-11-28T15:46:37.674Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -110,6 +110,18 @@
       "playedMatches": 11
     },
     {
+      "slug": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 5,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
       "slug": "keane-lewis-potter",
       "name": "Keane Lewis-Potter",
       "team": "Brentford FC",
@@ -119,7 +131,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "pascal-gro",
@@ -134,18 +146,6 @@
       "playedMatches": 11
     },
     {
-      "slug": "dominic-calvert-lewin",
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 11
-    },
-    {
       "slug": "bruno-fernandes",
       "name": "Bruno Fernandes",
       "team": "Manchester United FC",
@@ -155,7 +155,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "bryan-mbeumo",
@@ -167,7 +167,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "noah-okafor",
@@ -179,7 +179,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "oliver-mcburnie",
@@ -335,7 +335,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "lex-baena",
@@ -419,7 +419,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "slug": "alejandro-grimaldo",
@@ -551,7 +551,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "jonathan-burkardt",
@@ -659,7 +659,19 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 6
+      "playedMatches": 7
+    },
+    {
+      "slug": "said-el-mala",
+      "name": "Said El Mala",
+      "team": "1. FC Köln",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Germany",
+      "goals": 4,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 10
     },
     {
       "slug": "eren-dinkci",
@@ -695,7 +707,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "harry-kane",
@@ -707,18 +719,6 @@
       "goals": 4,
       "assists": 7,
       "penalties": 1,
-      "playedMatches": 10
-    },
-    {
-      "slug": "dayot-upamecano",
-      "name": "Dayot Upamecano",
-      "team": "FC Bayern München",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "France",
-      "goals": 3,
-      "assists": 0,
-      "penalties": 0,
       "playedMatches": 10
     },
     {
@@ -755,7 +755,7 @@
       "goals": 8,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "nikola-krstovi",
@@ -899,7 +899,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "christian-pulisic",
@@ -1043,7 +1043,7 @@
       "goals": 5,
       "assists": 8,
       "penalties": 3,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "louis-mafouta",
