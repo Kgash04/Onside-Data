@@ -1,17 +1,10 @@
 {
-  "lastUpdated": "2026-11-29T15:17:11.106Z",
+  "lastUpdated": "2026-11-30T01:51:21.422Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Arsenal FC",
-          "awayTeam": "Manchester City FC",
-          "utcDate": "2026-11-29T16:30:00Z",
-          "matchday": 12,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Coventry City FC",
           "awayTeam": "Ipswich Town FC",
@@ -144,34 +137,41 @@
           "utcDate": "2026-12-06T14:00:00Z",
           "matchday": 14,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Tottenham Hotspur FC",
+          "awayTeam": "Arsenal FC",
+          "utcDate": "2026-12-06T16:30:00Z",
+          "matchday": 14,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
           "team": "Arsenal FC",
-          "played": 11,
+          "played": 12,
           "won": 9,
-          "draw": 1,
+          "draw": 2,
           "lost": 1,
-          "points": 28
+          "points": 29
         },
         {
           "position": 2,
+          "team": "Manchester City FC",
+          "played": 12,
+          "won": 7,
+          "draw": 2,
+          "lost": 3,
+          "points": 23
+        },
+        {
+          "position": 3,
           "team": "Brighton & Hove Albion FC",
           "played": 12,
           "won": 7,
           "draw": 1,
           "lost": 4,
-          "points": 22
-        },
-        {
-          "position": 3,
-          "team": "Manchester City FC",
-          "played": 11,
-          "won": 7,
-          "draw": 1,
-          "lost": 3,
           "points": 22
         },
         {
@@ -185,6 +185,15 @@
         },
         {
           "position": 5,
+          "team": "AFC Bournemouth",
+          "played": 12,
+          "won": 6,
+          "draw": 3,
+          "lost": 3,
+          "points": 21
+        },
+        {
+          "position": 6,
           "team": "Brentford FC",
           "played": 12,
           "won": 5,
@@ -193,22 +202,13 @@
           "points": 20
         },
         {
-          "position": 6,
+          "position": 7,
           "team": "Leeds United FC",
           "played": 12,
           "won": 5,
           "draw": 5,
           "lost": 2,
           "points": 20
-        },
-        {
-          "position": 7,
-          "team": "AFC Bournemouth",
-          "played": 12,
-          "won": 5,
-          "draw": 4,
-          "lost": 3,
-          "points": 19
         },
         {
           "position": 8,
@@ -266,15 +266,6 @@
         },
         {
           "position": 14,
-          "team": "Fulham FC",
-          "played": 12,
-          "won": 2,
-          "draw": 6,
-          "lost": 4,
-          "points": 12
-        },
-        {
-          "position": 15,
           "team": "Nottingham Forest FC",
           "played": 12,
           "won": 3,
@@ -283,7 +274,7 @@
           "points": 12
         },
         {
-          "position": 16,
+          "position": 15,
           "team": "Ipswich Town FC",
           "played": 12,
           "won": 3,
@@ -292,13 +283,22 @@
           "points": 12
         },
         {
-          "position": 17,
+          "position": 16,
           "team": "Coventry City FC",
           "played": 12,
           "won": 4,
           "draw": 0,
           "lost": 8,
           "points": 12
+        },
+        {
+          "position": 17,
+          "team": "Fulham FC",
+          "played": 12,
+          "won": 2,
+          "draw": 5,
+          "lost": 5,
+          "points": 11
         },
         {
           "position": 18,
@@ -333,27 +333,6 @@
       "code": "PD",
       "name": "La Liga",
       "fixtures": [
-        {
-          "homeTeam": "RC Deportivo La Coruña",
-          "awayTeam": "FC Barcelona",
-          "utcDate": "2026-11-29T15:15:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "RC Celta de Vigo",
-          "awayTeam": "Villarreal CF",
-          "utcDate": "2026-11-29T17:30:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Real Sociedad de Fútbol",
-          "awayTeam": "Sevilla FC",
-          "utcDate": "2026-11-29T20:00:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "RCD Espanyol de Barcelona",
           "awayTeam": "Getafe CF",
@@ -472,17 +451,38 @@
           "utcDate": "2026-12-12T15:15:00Z",
           "matchday": 16,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Málaga CF",
+          "awayTeam": "FC Barcelona",
+          "utcDate": "2026-12-12T17:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Real Betis Balompié",
+          "awayTeam": "Real Racing Club de Santander",
+          "utcDate": "2026-12-12T20:00:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Club Atlético de Madrid",
+          "awayTeam": "Valencia CF",
+          "utcDate": "2026-12-13T13:00:00Z",
+          "matchday": 16,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
           "team": "FC Barcelona",
-          "played": 13,
-          "won": 12,
+          "played": 14,
+          "won": 13,
           "draw": 0,
           "lost": 1,
-          "points": 36
+          "points": 39
         },
         {
           "position": 2,
@@ -513,15 +513,24 @@
         },
         {
           "position": 5,
-          "team": "Real Sociedad de Fútbol",
-          "played": 13,
-          "won": 7,
-          "draw": 1,
-          "lost": 5,
+          "team": "Sevilla FC",
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
           "points": 22
         },
         {
           "position": 6,
+          "team": "Real Sociedad de Fútbol",
+          "played": 14,
+          "won": 7,
+          "draw": 1,
+          "lost": 6,
+          "points": 22
+        },
+        {
+          "position": 7,
           "team": "Real Racing Club de Santander",
           "played": 14,
           "won": 6,
@@ -530,7 +539,7 @@
           "points": 20
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "Athletic Club",
           "played": 13,
           "won": 5,
@@ -539,7 +548,7 @@
           "points": 19
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Deportivo Alavés",
           "played": 14,
           "won": 5,
@@ -548,31 +557,22 @@
           "points": 19
         },
         {
-          "position": 9,
-          "team": "Sevilla FC",
-          "played": 13,
+          "position": 10,
+          "team": "Villarreal CF",
+          "played": 14,
           "won": 5,
-          "draw": 4,
-          "lost": 4,
-          "points": 19
+          "draw": 3,
+          "lost": 6,
+          "points": 18
         },
         {
-          "position": 10,
+          "position": 11,
           "team": "CA Osasuna",
           "played": 14,
           "won": 4,
           "draw": 4,
           "lost": 6,
           "points": 16
-        },
-        {
-          "position": 11,
-          "team": "Villarreal CF",
-          "played": 13,
-          "won": 4,
-          "draw": 3,
-          "lost": 6,
-          "points": 15
         },
         {
           "position": 12,
@@ -586,10 +586,10 @@
         {
           "position": 13,
           "team": "RC Deportivo La Coruña",
-          "played": 13,
+          "played": 14,
           "won": 3,
           "draw": 6,
-          "lost": 4,
+          "lost": 5,
           "points": 15
         },
         {
@@ -604,10 +604,10 @@
         {
           "position": 15,
           "team": "RC Celta de Vigo",
-          "played": 13,
+          "played": 14,
           "won": 2,
           "draw": 7,
-          "lost": 4,
+          "lost": 5,
           "points": 13
         },
         {
@@ -661,27 +661,6 @@
       "code": "BL1",
       "name": "Bundesliga",
       "fixtures": [
-        {
-          "homeTeam": "SC Freiburg",
-          "awayTeam": "RB Leipzig",
-          "utcDate": "2026-11-29T14:30:00Z",
-          "matchday": 11,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "TSG 1899 Hoffenheim",
-          "awayTeam": "FC Augsburg",
-          "utcDate": "2026-11-29T16:30:00Z",
-          "matchday": 11,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Borussia Dortmund",
-          "awayTeam": "Bayer 04 Leverkusen",
-          "utcDate": "2026-11-29T18:30:00Z",
-          "matchday": 11,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "FC Bayern München",
           "awayTeam": "SC Paderborn 07",
@@ -800,29 +779,41 @@
           "utcDate": "2026-12-13T16:30:00Z",
           "matchday": 13,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "SV Werder Bremen",
+          "awayTeam": "Bayer 04 Leverkusen",
+          "utcDate": "2026-12-13T18:30:00Z",
+          "matchday": 13,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Bayern München",
+          "awayTeam": "SV Werder Bremen",
+          "utcDate": "2026-12-18T19:30:00Z",
+          "matchday": 14,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SV 07 Elversberg",
+          "awayTeam": "Hamburger SV",
+          "utcDate": "2026-12-19T14:30:00Z",
+          "matchday": 14,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
-          "team": "SC Freiburg",
-          "played": 11,
-          "won": 8,
-          "draw": 1,
-          "lost": 2,
-          "points": 25
-        },
-        {
-          "position": 2,
           "team": "Borussia Dortmund",
-          "played": 10,
+          "played": 11,
           "won": 7,
           "draw": 3,
-          "lost": 0,
+          "lost": 1,
           "points": 24
         },
         {
-          "position": 3,
+          "position": 2,
           "team": "FC Bayern München",
           "played": 11,
           "won": 6,
@@ -831,22 +822,31 @@
           "points": 23
         },
         {
+          "position": 3,
+          "team": "SC Freiburg",
+          "played": 11,
+          "won": 7,
+          "draw": 2,
+          "lost": 2,
+          "points": 23
+        },
+        {
           "position": 4,
           "team": "RB Leipzig",
           "played": 11,
           "won": 7,
-          "draw": 0,
-          "lost": 4,
-          "points": 21
+          "draw": 1,
+          "lost": 3,
+          "points": 22
         },
         {
           "position": 5,
           "team": "Bayer 04 Leverkusen",
-          "played": 10,
-          "won": 6,
+          "played": 11,
+          "won": 7,
           "draw": 1,
           "lost": 3,
-          "points": 19
+          "points": 22
         },
         {
           "position": 6,
@@ -868,6 +868,15 @@
         },
         {
           "position": 8,
+          "team": "FC Augsburg",
+          "played": 11,
+          "won": 4,
+          "draw": 3,
+          "lost": 4,
+          "points": 15
+        },
+        {
+          "position": 9,
           "team": "VfB Stuttgart",
           "played": 11,
           "won": 4,
@@ -876,7 +885,7 @@
           "points": 14
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "1. FC Köln",
           "played": 11,
           "won": 3,
@@ -885,7 +894,7 @@
           "points": 13
         },
         {
-          "position": 10,
+          "position": 11,
           "team": "SC Paderborn 07",
           "played": 11,
           "won": 3,
@@ -894,7 +903,7 @@
           "points": 13
         },
         {
-          "position": 11,
+          "position": 12,
           "team": "1. FSV Mainz 05",
           "played": 11,
           "won": 4,
@@ -903,7 +912,7 @@
           "points": 13
         },
         {
-          "position": 12,
+          "position": 13,
           "team": "SV 07 Elversberg",
           "played": 11,
           "won": 4,
@@ -912,7 +921,7 @@
           "points": 13
         },
         {
-          "position": 13,
+          "position": 14,
           "team": "Hamburger SV",
           "played": 11,
           "won": 4,
@@ -921,21 +930,12 @@
           "points": 13
         },
         {
-          "position": 14,
-          "team": "FC Augsburg",
-          "played": 10,
-          "won": 3,
-          "draw": 3,
-          "lost": 4,
-          "points": 12
-        },
-        {
           "position": 15,
           "team": "TSG 1899 Hoffenheim",
-          "played": 10,
+          "played": 11,
           "won": 4,
           "draw": 0,
-          "lost": 6,
+          "lost": 7,
           "points": 12
         },
         {
@@ -971,20 +971,6 @@
       "code": "SA",
       "name": "Serie A",
       "fixtures": [
-        {
-          "homeTeam": "AS Roma",
-          "awayTeam": "AC Monza",
-          "utcDate": "2026-11-29T17:00:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Como 1907",
-          "awayTeam": "Juventus FC",
-          "utcDate": "2026-11-29T19:45:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "US Lecce",
           "awayTeam": "Atalanta BC",
@@ -1110,6 +1096,20 @@
           "utcDate": "2026-12-13T14:00:00Z",
           "matchday": 15,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Parma Calcio 1913",
+          "awayTeam": "ACF Fiorentina",
+          "utcDate": "2026-12-13T17:00:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SSC Napoli",
+          "awayTeam": "AC Milan",
+          "utcDate": "2026-12-13T19:45:00Z",
+          "matchday": 15,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1124,6 +1124,15 @@
         },
         {
           "position": 2,
+          "team": "AS Roma",
+          "played": 13,
+          "won": 10,
+          "draw": 3,
+          "lost": 0,
+          "points": 33
+        },
+        {
+          "position": 3,
           "team": "FC Internazionale Milano",
           "played": 13,
           "won": 10,
@@ -1132,31 +1141,22 @@
           "points": 32
         },
         {
-          "position": 3,
-          "team": "AS Roma",
-          "played": 12,
+          "position": 4,
+          "team": "Como 1907",
+          "played": 13,
           "won": 9,
-          "draw": 3,
-          "lost": 0,
-          "points": 30
+          "draw": 2,
+          "lost": 2,
+          "points": 29
         },
         {
-          "position": 4,
+          "position": 5,
           "team": "AC Milan",
           "played": 12,
           "won": 8,
           "draw": 3,
           "lost": 1,
           "points": 27
-        },
-        {
-          "position": 5,
-          "team": "Como 1907",
-          "played": 12,
-          "won": 8,
-          "draw": 2,
-          "lost": 2,
-          "points": 26
         },
         {
           "position": 6,
@@ -1170,10 +1170,10 @@
         {
           "position": 7,
           "team": "Juventus FC",
-          "played": 12,
+          "played": 13,
           "won": 6,
           "draw": 3,
-          "lost": 3,
+          "lost": 4,
           "points": 21
         },
         {
@@ -1233,10 +1233,10 @@
         {
           "position": 14,
           "team": "AC Monza",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "draw": 1,
-          "lost": 8,
+          "lost": 9,
           "points": 10
         },
         {
@@ -1299,20 +1299,6 @@
       "code": "FL1",
       "name": "Ligue 1",
       "fixtures": [
-        {
-          "homeTeam": "Toulouse FC",
-          "awayTeam": "Stade Rennais FC 1901",
-          "utcDate": "2026-11-29T16:15:00Z",
-          "matchday": 12,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Olympique Lyonnais",
-          "awayTeam": "AS Monaco FC",
-          "utcDate": "2026-11-29T19:45:00Z",
-          "matchday": 12,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Toulouse FC",
           "awayTeam": "Paris Saint-Germain FC",
@@ -1438,6 +1424,20 @@
           "utcDate": "2026-12-13T19:45:00Z",
           "matchday": 14,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Stade Brestois 29",
+          "awayTeam": "Olympique de Marseille",
+          "utcDate": "2027-01-02T16:00:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "ES Troyes AC",
+          "awayTeam": "Stade Rennais FC 1901",
+          "utcDate": "2027-01-02T20:00:00Z",
+          "matchday": 15,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1488,15 +1488,6 @@
         },
         {
           "position": 6,
-          "team": "Olympique Lyonnais",
-          "played": 11,
-          "won": 6,
-          "draw": 2,
-          "lost": 3,
-          "points": 20
-        },
-        {
-          "position": 7,
           "team": "OGC Nice",
           "played": 12,
           "won": 6,
@@ -1505,7 +1496,25 @@
           "points": 20
         },
         {
+          "position": 7,
+          "team": "Olympique Lyonnais",
+          "played": 12,
+          "won": 6,
+          "draw": 2,
+          "lost": 4,
+          "points": 20
+        },
+        {
           "position": 8,
+          "team": "AS Monaco FC",
+          "played": 12,
+          "won": 5,
+          "draw": 5,
+          "lost": 2,
+          "points": 20
+        },
+        {
+          "position": 9,
           "team": "Racing Club de Lens",
           "played": 12,
           "won": 5,
@@ -1514,40 +1523,31 @@
           "points": 17
         },
         {
-          "position": 9,
-          "team": "AS Monaco FC",
-          "played": 11,
+          "position": 10,
+          "team": "Toulouse FC",
+          "played": 12,
           "won": 4,
           "draw": 5,
-          "lost": 2,
-          "points": 17
-        },
-        {
-          "position": 10,
-          "team": "Stade Rennais FC 1901",
-          "played": 11,
-          "won": 5,
-          "draw": 2,
-          "lost": 4,
+          "lost": 3,
           "points": 17
         },
         {
           "position": 11,
+          "team": "Stade Rennais FC 1901",
+          "played": 12,
+          "won": 5,
+          "draw": 2,
+          "lost": 5,
+          "points": 17
+        },
+        {
+          "position": 12,
           "team": "FC Lorient",
           "played": 12,
           "won": 4,
           "draw": 4,
           "lost": 4,
           "points": 16
-        },
-        {
-          "position": 12,
-          "team": "Toulouse FC",
-          "played": 11,
-          "won": 3,
-          "draw": 5,
-          "lost": 3,
-          "points": 14
         },
         {
           "position": 13,
