@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T02:08:12.387Z",
+  "lastUpdated": "2026-11-30T19:39:32.475Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -323,7 +323,7 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "sergio-camello",
@@ -746,6 +746,18 @@
       "playedMatches": 12
     },
     {
+      "slug": "nikola-krstovi",
+      "name": "Nikola Krstović",
+      "team": "Atalanta BC",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "Montenegro",
+      "goals": 8,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 13
+    },
+    {
       "slug": "antonio-raimondo",
       "name": "Antonio Raimondo",
       "team": "Frosinone Calcio",
@@ -782,18 +794,6 @@
       "playedMatches": 13
     },
     {
-      "slug": "nikola-krstovi",
-      "name": "Nikola Krstović",
-      "team": "Atalanta BC",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "Montenegro",
-      "goals": 7,
-      "assists": 2,
-      "penalties": 0,
-      "playedMatches": 12
-    },
-    {
       "slug": "francesco-esposito",
       "name": "Francesco Esposito",
       "team": "FC Internazionale Milano",
@@ -815,7 +815,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "milutin-osmaji",
@@ -851,7 +851,7 @@
       "goals": 5,
       "assists": 6,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "che-adams",
@@ -923,7 +923,7 @@
       "goals": 5,
       "assists": 0,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "giacomo-cal",
@@ -947,7 +947,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "gustav-isaksen",
