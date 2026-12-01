@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:39:32.475Z",
+  "lastUpdated": "2026-12-01T09:31:26.564Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -818,6 +818,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "adrien-rabiot",
+      "name": "Adrien Rabiot",
+      "team": "AC Milan",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "France",
+      "goals": 6,
+      "assists": 6,
+      "penalties": 0,
+      "playedMatches": 11
+    },
+    {
       "slug": "milutin-osmaji",
       "name": "Milutin Osmajić",
       "team": "Genoa CFC",
@@ -840,18 +852,6 @@
       "assists": 4,
       "penalties": 0,
       "playedMatches": 13
-    },
-    {
-      "slug": "adrien-rabiot",
-      "name": "Adrien Rabiot",
-      "team": "AC Milan",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "France",
-      "goals": 5,
-      "assists": 6,
-      "penalties": 0,
-      "playedMatches": 11
     },
     {
       "slug": "che-adams",
