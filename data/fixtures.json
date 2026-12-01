@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T18:44:39.020Z",
+  "lastUpdated": "2026-12-01T09:18:15.405Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -334,13 +334,6 @@
       "name": "La Liga",
       "fixtures": [
         {
-          "homeTeam": "RCD Espanyol de Barcelona",
-          "awayTeam": "Getafe CF",
-          "utcDate": "2026-11-30T20:00:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Real Sociedad de Fútbol",
           "awayTeam": "Real Madrid CF",
           "utcDate": "2026-12-02T18:00:00Z",
@@ -472,6 +465,13 @@
           "utcDate": "2026-12-13T13:00:00Z",
           "matchday": 16,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "RC Deportivo La Coruña",
+          "awayTeam": "Athletic Club",
+          "utcDate": "2026-12-13T15:15:00Z",
+          "matchday": 16,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -567,7 +567,7 @@
         },
         {
           "position": 11,
-          "team": "CA Osasuna",
+          "team": "RCD Espanyol de Barcelona",
           "played": 14,
           "won": 4,
           "draw": 4,
@@ -576,12 +576,12 @@
         },
         {
           "position": 12,
-          "team": "RCD Espanyol de Barcelona",
-          "played": 13,
+          "team": "CA Osasuna",
+          "played": 14,
           "won": 4,
-          "draw": 3,
+          "draw": 4,
           "lost": 6,
-          "points": 15
+          "points": 16
         },
         {
           "position": 13,
@@ -621,20 +621,20 @@
         },
         {
           "position": 17,
+          "team": "Getafe CF",
+          "played": 14,
+          "won": 3,
+          "draw": 4,
+          "lost": 7,
+          "points": 13
+        },
+        {
+          "position": 18,
           "team": "Levante UD",
           "played": 14,
           "won": 2,
           "draw": 6,
           "lost": 6,
-          "points": 12
-        },
-        {
-          "position": 18,
-          "team": "Getafe CF",
-          "played": 13,
-          "won": 3,
-          "draw": 3,
-          "lost": 7,
           "points": 12
         },
         {
@@ -972,20 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "US Lecce",
-          "awayTeam": "Atalanta BC",
-          "utcDate": "2026-11-30T17:30:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Cagliari Calcio",
-          "awayTeam": "AC Milan",
-          "utcDate": "2026-11-30T19:45:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Bologna FC 1909",
           "awayTeam": "AS Roma",
           "utcDate": "2026-12-04T19:45:00Z",
@@ -1110,6 +1096,20 @@
           "utcDate": "2026-12-13T19:45:00Z",
           "matchday": 15,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Atalanta BC",
+          "awayTeam": "Genoa CFC",
+          "utcDate": "2026-12-14T17:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Juventus FC",
+          "awayTeam": "AC Monza",
+          "utcDate": "2026-12-14T19:45:00Z",
+          "matchday": 15,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1142,21 +1142,21 @@
         },
         {
           "position": 4,
+          "team": "AC Milan",
+          "played": 13,
+          "won": 9,
+          "draw": 3,
+          "lost": 1,
+          "points": 30
+        },
+        {
+          "position": 5,
           "team": "Como 1907",
           "played": 13,
           "won": 9,
           "draw": 2,
           "lost": 2,
           "points": 29
-        },
-        {
-          "position": 5,
-          "team": "AC Milan",
-          "played": 12,
-          "won": 8,
-          "draw": 3,
-          "lost": 1,
-          "points": 27
         },
         {
           "position": 6,
@@ -1215,10 +1215,10 @@
         {
           "position": 12,
           "team": "Cagliari Calcio",
-          "played": 12,
+          "played": 13,
           "won": 5,
           "draw": 1,
-          "lost": 6,
+          "lost": 7,
           "points": 16
         },
         {
