@@ -1,17 +1,10 @@
 {
-  "lastUpdated": "2026-12-01T09:18:15.405Z",
+  "lastUpdated": "2026-12-02T12:19:05.135Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Coventry City FC",
-          "awayTeam": "Ipswich Town FC",
-          "utcDate": "2026-12-01T20:00:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Liverpool FC",
           "awayTeam": "Sunderland AFC",
@@ -144,6 +137,13 @@
           "utcDate": "2026-12-06T16:30:00Z",
           "matchday": 14,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Ipswich Town FC",
+          "awayTeam": "Newcastle United FC",
+          "utcDate": "2026-12-12T15:00:00Z",
+          "matchday": 15,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -266,6 +266,15 @@
         },
         {
           "position": 14,
+          "team": "Coventry City FC",
+          "played": 13,
+          "won": 5,
+          "draw": 0,
+          "lost": 8,
+          "points": 15
+        },
+        {
+          "position": 15,
           "team": "Nottingham Forest FC",
           "played": 12,
           "won": 3,
@@ -274,21 +283,12 @@
           "points": 12
         },
         {
-          "position": 15,
+          "position": 16,
           "team": "Ipswich Town FC",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "draw": 3,
-          "lost": 6,
-          "points": 12
-        },
-        {
-          "position": 16,
-          "team": "Coventry City FC",
-          "played": 12,
-          "won": 4,
-          "draw": 0,
-          "lost": 8,
+          "lost": 7,
           "points": 12
         },
         {
