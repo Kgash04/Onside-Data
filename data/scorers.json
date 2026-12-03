@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:36:12.920Z",
+  "lastUpdated": "2026-12-03T16:48:23.211Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -8,10 +8,10 @@
       "league": "Premier League",
       "leagueCode": "PL",
       "nationality": "Norway",
-      "goals": 10,
+      "goals": 11,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "alexander-isak",
@@ -23,7 +23,7 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "thierno-barry",
@@ -33,9 +33,9 @@
       "leagueCode": "PL",
       "nationality": "France",
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "marcus-tavernier",
@@ -47,7 +47,19 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "slug": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "team": "Newcastle United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 13
     },
     {
       "slug": "nicolas-jackson",
@@ -59,7 +71,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "evanilson",
@@ -71,7 +83,19 @@
       "goals": 6,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "slug": "oliver-mcburnie",
+      "name": "Oliver McBurnie",
+      "team": "Hull City AFC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Scotland",
+      "goals": 6,
+      "assists": 3,
+      "penalties": 2,
+      "playedMatches": 13
     },
     {
       "slug": "jo-o-pedro",
@@ -95,7 +119,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "rayan-cherki",
@@ -107,7 +131,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "dominic-calvert-lewin",
@@ -119,19 +143,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
-    },
-    {
-      "slug": "oliver-mcburnie",
-      "name": "Oliver McBurnie",
-      "team": "Hull City AFC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Scotland",
-      "goals": 5,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "kai-havertz",
@@ -143,7 +155,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "keane-lewis-potter",
@@ -155,7 +167,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "pascal-gro",
@@ -167,7 +179,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "kevin-schade",
@@ -179,7 +191,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "bruno-fernandes",
@@ -191,7 +203,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "bryan-mbeumo",
@@ -201,21 +213,9 @@
       "leagueCode": "PL",
       "nationality": "Cameroon",
       "goals": 4,
-      "assists": 0,
+      "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
-    },
-    {
-      "slug": "harvey-barnes",
-      "name": "Harvey Barnes",
-      "team": "Newcastle United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "noah-okafor",
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "bukayo-saka",
@@ -248,10 +248,10 @@
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "Brazil",
-      "goals": 18,
+      "goals": 19,
       "assists": 2,
-      "penalties": 3,
-      "playedMatches": 13
+      "penalties": 4,
+      "playedMatches": 14
     },
     {
       "slug": "kylian-mbapp",
@@ -263,7 +263,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": 3,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "yassir-zabiri",
@@ -284,10 +284,10 @@
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "Spain",
-      "goals": 11,
+      "goals": 12,
       "assists": 11,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "ante-budimir",
@@ -371,7 +371,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "fer-ni-o",
@@ -407,7 +407,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 4,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "jude-bellingham",
@@ -443,7 +443,7 @@
       "goals": 5,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "brugui",
