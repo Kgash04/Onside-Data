@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T16:48:23.211Z",
+  "lastUpdated": "2026-12-04T10:25:02.210Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -230,16 +230,16 @@
       "playedMatches": 12
     },
     {
-      "slug": "bukayo-saka",
-      "name": "Bukayo Saka",
-      "team": "Arsenal FC",
+      "slug": "rodrigo-muniz",
+      "name": "Rodrigo Muniz",
+      "team": "Fulham FC",
       "league": "Premier League",
       "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 3,
+      "nationality": "Brazil",
+      "goals": 4,
       "assists": 0,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 13
     },
     {
       "slug": "raphinha",
