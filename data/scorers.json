@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:25:02.210Z",
+  "lastUpdated": "2026-12-04T22:08:04.946Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -302,6 +302,18 @@
       "playedMatches": 14
     },
     {
+      "slug": "roberto-fern-ndez",
+      "name": "Roberto Fernández",
+      "team": "RCD Espanyol de Barcelona",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 8,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 15
+    },
+    {
       "slug": "ferm-n-l-pez",
       "name": "Fermín López",
       "team": "FC Barcelona",
@@ -314,18 +326,6 @@
       "playedMatches": 13
     },
     {
-      "slug": "roberto-fern-ndez",
-      "name": "Roberto Fernández",
-      "team": "RCD Espanyol de Barcelona",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Spain",
-      "goals": 7,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 14
-    },
-    {
       "slug": "sergio-camello",
       "name": "Sergio Camello",
       "team": "Rayo Vallecano de Madrid",
@@ -335,6 +335,18 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
+      "playedMatches": 14
+    },
+    {
+      "slug": "lucas-boy",
+      "name": "Lucas Boyé",
+      "team": "Deportivo Alavés",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Argentina",
+      "goals": 7,
+      "assists": 1,
+      "penalties": 2,
       "playedMatches": 14
     },
     {
@@ -384,18 +396,6 @@
       "assists": 0,
       "penalties": 1,
       "playedMatches": 14
-    },
-    {
-      "slug": "lucas-boy",
-      "name": "Lucas Boyé",
-      "team": "Deportivo Alavés",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Argentina",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
     },
     {
       "slug": "alejandro-grimaldo",
@@ -479,7 +479,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "niclas-f-llkrug",
@@ -502,6 +502,18 @@
       "nationality": "Czech Republic",
       "goals": 10,
       "assists": 2,
+      "penalties": 0,
+      "playedMatches": 11
+    },
+    {
+      "slug": "michael-olise",
+      "name": "Michael Olise",
+      "team": "FC Bayern München",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "France",
+      "goals": 7,
+      "assists": 3,
       "penalties": 0,
       "playedMatches": 11
     },
@@ -540,18 +552,6 @@
       "assists": 0,
       "penalties": 0,
       "playedMatches": 11
-    },
-    {
-      "slug": "michael-olise",
-      "name": "Michael Olise",
-      "team": "FC Bayern München",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "France",
-      "goals": 6,
-      "assists": 3,
-      "penalties": 0,
-      "playedMatches": 10
     },
     {
       "slug": "igor-matanovic",
@@ -671,7 +671,7 @@
       "goals": 5,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "luis-d-az",
@@ -683,7 +683,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "slug": "eren-dinkci",
@@ -731,7 +731,7 @@
       "goals": 13,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "gustavo-varela",
@@ -887,7 +887,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "rodrigo-mora",
@@ -899,7 +899,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "lautaro-mart-nez",
@@ -1022,6 +1022,18 @@
       "playedMatches": 12
     },
     {
+      "slug": "ferr-n-torres",
+      "name": "Ferrán Torres",
+      "team": "Paris Saint-Germain FC",
+      "league": "Ligue 1",
+      "leagueCode": "FL1",
+      "nationality": "Spain",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 13
+    },
+    {
       "slug": "cameron-archer",
       "name": "Cameron Archer",
       "team": "AJ Auxerre",
@@ -1043,7 +1055,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "abdallah-sima",
@@ -1079,18 +1091,6 @@
       "goals": 5,
       "assists": 9,
       "penalties": 3,
-      "playedMatches": 12
-    },
-    {
-      "slug": "ferr-n-torres",
-      "name": "Ferrán Torres",
-      "team": "Paris Saint-Germain FC",
-      "league": "Ligue 1",
-      "leagueCode": "FL1",
-      "nationality": "Spain",
-      "goals": 5,
-      "assists": 1,
-      "penalties": 0,
       "playedMatches": 12
     },
     {
@@ -1199,7 +1199,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "kylian-mbapp",
