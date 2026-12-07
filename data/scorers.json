@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:55:30.782Z",
+  "lastUpdated": "2026-12-07T02:01:04.852Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -338,6 +338,18 @@
       "playedMatches": 12
     },
     {
+      "slug": "lex-baena",
+      "name": "Álex Baena",
+      "team": "Club Atlético de Madrid",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 7,
+      "assists": 4,
+      "penalties": 0,
+      "playedMatches": 16
+    },
+    {
       "slug": "sergio-camello",
       "name": "Sergio Camello",
       "team": "Rayo Vallecano de Madrid",
@@ -374,16 +386,16 @@
       "playedMatches": 10
     },
     {
-      "slug": "lex-baena",
-      "name": "Álex Baena",
+      "slug": "alejandro-grimaldo",
+      "name": "Alejandro Grimaldo",
       "team": "Club Atlético de Madrid",
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "Spain",
-      "goals": 6,
-      "assists": 4,
-      "penalties": 0,
-      "playedMatches": 15
+      "goals": 7,
+      "assists": 2,
+      "penalties": 5,
+      "playedMatches": 16
     },
     {
       "slug": "georges-mikautadze",
@@ -422,18 +434,6 @@
       "playedMatches": 15
     },
     {
-      "slug": "alejandro-grimaldo",
-      "name": "Alejandro Grimaldo",
-      "team": "Club Atlético de Madrid",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Spain",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 4,
-      "playedMatches": 15
-    },
-    {
       "slug": "jude-bellingham",
       "name": "Jude Bellingham",
       "team": "Real Madrid CF",
@@ -444,6 +444,18 @@
       "assists": 4,
       "penalties": 0,
       "playedMatches": 15
+    },
+    {
+      "slug": "giuliano-simeone",
+      "name": "Giuliano Simeone",
+      "team": "Club Atlético de Madrid",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Argentina",
+      "goals": 5,
+      "assists": 3,
+      "penalties": 0,
+      "playedMatches": 16
     },
     {
       "slug": "brugui",
@@ -465,20 +477,8 @@
       "leagueCode": "PD",
       "nationality": "Spain",
       "goals": 5,
-      "assists": 4,
-      "penalties": 2,
-      "playedMatches": 15
-    },
-    {
-      "slug": "mariano-d-az",
-      "name": "Mariano Díaz",
-      "team": "Deportivo Alavés",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Dominican Republic",
-      "goals": 4,
       "assists": 5,
-      "penalties": 0,
+      "penalties": 2,
       "playedMatches": 15
     },
     {
@@ -662,6 +662,18 @@
       "playedMatches": 12
     },
     {
+      "slug": "maurice-krattenmacher",
+      "name": "Maurice Krattenmacher",
+      "team": "SV 07 Elversberg",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Germany",
+      "goals": 5,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 12
+    },
+    {
       "slug": "stefano-marino",
       "name": "Stefano Marino",
       "team": "SC Paderborn 07",
@@ -704,18 +716,6 @@
       "league": "Bundesliga",
       "leagueCode": "BL1",
       "nationality": "Turkey",
-      "goals": 4,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 12
-    },
-    {
-      "slug": "joseph-scally",
-      "name": "Joseph Scally",
-      "team": "Borussia Mönchengladbach",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "USA",
       "goals": 4,
       "assists": 1,
       "penalties": 0,
@@ -815,7 +815,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "adrien-rabiot",
@@ -827,7 +827,7 @@
       "goals": 6,
       "assists": 6,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "milutin-osmaji",
@@ -947,7 +947,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "gustav-isaksen",
@@ -962,6 +962,18 @@
       "playedMatches": 14
     },
     {
+      "slug": "esteban-lepaul",
+      "name": "Esteban Lepaul",
+      "team": "Stade Rennais FC 1901",
+      "league": "Ligue 1",
+      "leagueCode": "FL1",
+      "nationality": "France",
+      "goals": 11,
+      "assists": 1,
+      "penalties": 5,
+      "playedMatches": 10
+    },
+    {
       "slug": "amine-gouiri",
       "name": "Amine Gouiri",
       "team": "Olympique de Marseille",
@@ -971,19 +983,7 @@
       "goals": 9,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 12
-    },
-    {
-      "slug": "esteban-lepaul",
-      "name": "Esteban Lepaul",
-      "team": "Stade Rennais FC 1901",
-      "league": "Ligue 1",
-      "leagueCode": "FL1",
-      "nationality": "France",
-      "goals": 9,
-      "assists": 0,
-      "penalties": 5,
-      "playedMatches": 10
+      "playedMatches": 13
     },
     {
       "slug": "lassine-sinayoko",
@@ -1007,7 +1007,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "cameron-archer",
@@ -1043,6 +1043,18 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
+      "playedMatches": 13
+    },
+    {
+      "slug": "ludovic-ajorque",
+      "name": "Ludovic Ajorque",
+      "team": "Stade Brestois 29",
+      "league": "Ligue 1",
+      "leagueCode": "FL1",
+      "nationality": "France",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1,
       "playedMatches": 13
     },
     {
@@ -1106,18 +1118,6 @@
       "playedMatches": 11
     },
     {
-      "slug": "ludovic-ajorque",
-      "name": "Ludovic Ajorque",
-      "team": "Stade Brestois 29",
-      "league": "Ligue 1",
-      "leagueCode": "FL1",
-      "nationality": "France",
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
-    },
-    {
       "slug": "josh-maja",
       "name": "Josh Maja",
       "team": "Le Havre AC",
@@ -1149,7 +1149,7 @@
       "leagueCode": "FL1",
       "nationality": "Poland",
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "penalties": 0,
       "playedMatches": 13
     },
