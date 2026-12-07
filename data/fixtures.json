@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T01:46:43.680Z",
+  "lastUpdated": "2026-12-07T18:49:10.375Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -972,13 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "Venezia FC",
-          "awayTeam": "US Sassuolo Calcio",
-          "utcDate": "2026-12-07T17:30:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "ACF Fiorentina",
           "awayTeam": "Cagliari Calcio",
           "utcDate": "2026-12-07T19:45:00Z",
@@ -1108,6 +1101,13 @@
           "homeTeam": "Venezia FC",
           "awayTeam": "AC Monza",
           "utcDate": "2026-12-20T14:00:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Genoa CFC",
+          "awayTeam": "Udinese Calcio",
+          "utcDate": "2026-12-20T17:00:00Z",
           "matchday": 16,
           "status": "TIMED"
         }
@@ -1250,16 +1250,16 @@
         },
         {
           "position": 16,
-          "team": "ACF Fiorentina",
-          "played": 13,
-          "won": 2,
+          "team": "US Sassuolo Calcio",
+          "played": 14,
+          "won": 3,
           "draw": 3,
           "lost": 8,
-          "points": 9
+          "points": 12
         },
         {
           "position": 17,
-          "team": "US Sassuolo Calcio",
+          "team": "ACF Fiorentina",
           "played": 13,
           "won": 2,
           "draw": 3,
@@ -1287,10 +1287,10 @@
         {
           "position": 20,
           "team": "Venezia FC",
-          "played": 13,
+          "played": 14,
           "won": 2,
           "draw": 1,
-          "lost": 10,
+          "lost": 11,
           "points": 7
         }
       ]
