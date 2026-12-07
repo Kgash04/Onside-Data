@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T02:01:04.852Z",
+  "lastUpdated": "2026-12-07T20:05:54.614Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -383,7 +383,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "alejandro-grimaldo",
@@ -921,9 +921,9 @@
       "leagueCode": "SA",
       "nationality": "Italy",
       "goals": 5,
-      "assists": 0,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "giacomo-cal",
