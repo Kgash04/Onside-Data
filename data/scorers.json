@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:05:54.614Z",
+  "lastUpdated": "2026-12-08T06:51:54.036Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -434,6 +434,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "isaac",
+      "name": "Isaac",
+      "team": "Sevilla FC",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 5,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 14
+    },
+    {
       "slug": "jude-bellingham",
       "name": "Jude Bellingham",
       "team": "Real Madrid CF",
@@ -468,18 +480,6 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 14
-    },
-    {
-      "slug": "lex-berenguer",
-      "name": "Álex Berenguer",
-      "team": "Athletic Club",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Spain",
-      "goals": 5,
-      "assists": 5,
-      "penalties": 2,
-      "playedMatches": 15
     },
     {
       "slug": "patrik-schick",
@@ -842,6 +842,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "mateo-pellegrino",
+      "name": "Mateo Pellegrino",
+      "team": "ACF Fiorentina",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "Argentina",
+      "goals": 6,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 14
+    },
+    {
       "slug": "tijjani-noslin",
       "name": "Tijjani Noslin",
       "team": "SS Lazio",
@@ -946,18 +958,6 @@
       "nationality": "USA",
       "goals": 5,
       "assists": 1,
-      "penalties": 0,
-      "playedMatches": 14
-    },
-    {
-      "slug": "gustav-isaksen",
-      "name": "Gustav Isaksen",
-      "team": "SS Lazio",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "Denmark",
-      "goals": 5,
-      "assists": 2,
       "penalties": 0,
       "playedMatches": 14
     },
