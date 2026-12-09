@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T06:51:54.036Z",
+  "lastUpdated": "2026-12-09T00:55:28.639Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -1202,6 +1202,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "nicolo-tresoldi",
+      "name": "Nicolo Tresoldi",
+      "team": "Club Brugge KV",
+      "league": "Champions League",
+      "leagueCode": "CL",
+      "nationality": "Italy",
+      "goals": 6,
+      "assists": 0,
+      "penalties": 2,
+      "playedMatches": 6
+    },
+    {
       "slug": "kylian-mbapp",
       "name": "Kylian Mbappé",
       "team": "Real Madrid CF",
@@ -1214,6 +1226,18 @@
       "playedMatches": 5
     },
     {
+      "slug": "erling-haaland",
+      "name": "Erling Haaland",
+      "team": "Manchester City FC",
+      "league": "Champions League",
+      "leagueCode": "CL",
+      "nationality": "Norway",
+      "goals": 6,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 6
+    },
+    {
       "slug": "luis-su-rez",
       "name": "Luis Suárez",
       "team": "Sporting Clube de Portugal",
@@ -1223,7 +1247,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 3,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "anastasios-douvikas",
@@ -1238,24 +1262,12 @@
       "playedMatches": 5
     },
     {
-      "slug": "nicolo-tresoldi",
-      "name": "Nicolo Tresoldi",
-      "team": "Club Brugge KV",
+      "slug": "raphinha",
+      "name": "Raphinha",
+      "team": "FC Barcelona",
       "league": "Champions League",
       "leagueCode": "CL",
-      "nationality": "Italy",
-      "goals": 5,
-      "assists": 0,
-      "penalties": 2,
-      "playedMatches": 5
-    },
-    {
-      "slug": "erling-haaland",
-      "name": "Erling Haaland",
-      "team": "Manchester City FC",
-      "league": "Champions League",
-      "leagueCode": "CL",
-      "nationality": "Norway",
+      "nationality": "Brazil",
       "goals": 5,
       "assists": 0,
       "penalties": 0,
@@ -1271,7 +1283,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "sehrou-guirassy",
@@ -1284,18 +1296,6 @@
       "assists": 0,
       "penalties": 1,
       "playedMatches": 5
-    },
-    {
-      "slug": "raphinha",
-      "name": "Raphinha",
-      "team": "FC Barcelona",
-      "league": "Champions League",
-      "leagueCode": "CL",
-      "nationality": "Brazil",
-      "goals": 4,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 4
     },
     {
       "slug": "ermedin-demirovic",
@@ -1319,7 +1319,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 4
+      "playedMatches": 5
     },
     {
       "slug": "fabi-n-ruiz",
@@ -1355,7 +1355,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 2,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "aleksey-batrakov",
@@ -1365,9 +1365,9 @@
       "leagueCode": "CL",
       "nationality": "Russia",
       "goals": 4,
-      "assists": 0,
+      "assists": 2,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "nicolas-jackson",
@@ -1379,7 +1379,7 @@
       "goals": 3,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "federico-valverde",
@@ -1403,7 +1403,7 @@
       "goals": 3,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "lamine-yamal",
@@ -1439,7 +1439,7 @@
       "goals": 3,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
     }
   ]
 }
