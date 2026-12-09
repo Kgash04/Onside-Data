@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T06:41:24.864Z",
+  "lastUpdated": "2026-12-09T00:34:26.505Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -1610,69 +1610,6 @@
       "name": "Champions League",
       "fixtures": [
         {
-          "homeTeam": "Villarreal CF",
-          "awayTeam": "Sabah FK",
-          "utcDate": "2026-12-08T17:45:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Viking FK",
-          "awayTeam": "Feyenoord Rotterdam",
-          "utcDate": "2026-12-08T17:45:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "Manchester City FC",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Aston Villa FC",
-          "awayTeam": "Paris Saint-Germain FC",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "FC Bayern München",
-          "awayTeam": "SK Slavia Praha",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "SSC Napoli",
-          "awayTeam": "Club Brugge KV",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "AS Roma",
-          "awayTeam": "Sporting Clube de Portugal",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Manchester United FC",
-          "awayTeam": "RB Leipzig",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "PAE AEK",
-          "awayTeam": "Galatasaray SK",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "matchday": 6,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Real Betis Balompié",
           "awayTeam": "Como 1907",
           "utcDate": "2026-12-09T17:45:00Z",
@@ -1746,6 +1683,69 @@
           "homeTeam": "Galatasaray SK",
           "awayTeam": "Feyenoord Rotterdam",
           "utcDate": "2027-01-19T17:45:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Real Madrid CF",
+          "awayTeam": "LASK Linz",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Internazionale Milano",
+          "awayTeam": "Liverpool FC",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "VfB Stuttgart",
+          "awayTeam": "Club Brugge KV",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Aston Villa FC",
+          "awayTeam": "Borussia Dortmund",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "PAE AEK",
+          "awayTeam": "AS Roma",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Porto",
+          "awayTeam": "SK Slavia Praha",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Lille OSC",
+          "awayTeam": "ŠK Slovan Bratislava",
+          "utcDate": "2027-01-19T20:00:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Fenerbahçe SK",
+          "awayTeam": "Villarreal CF",
+          "utcDate": "2027-01-20T17:45:00Z",
+          "matchday": 7,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Sabah FK",
+          "awayTeam": "SSC Napoli",
+          "utcDate": "2027-01-20T17:45:00Z",
           "matchday": 7,
           "status": "TIMED"
         }
