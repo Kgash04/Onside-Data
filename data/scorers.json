@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:55:28.639Z",
+  "lastUpdated": "2026-12-09T21:33:55.265Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -434,6 +434,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "lex-berenguer",
+      "name": "Álex Berenguer",
+      "team": "Athletic Club",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 6,
+      "assists": 6,
+      "penalties": 2,
+      "playedMatches": 15
+    },
+    {
       "slug": "isaac",
       "name": "Isaac",
       "team": "Sevilla FC",
@@ -468,18 +480,6 @@
       "assists": 3,
       "penalties": 0,
       "playedMatches": 16
-    },
-    {
-      "slug": "brugui",
-      "name": "Brugui",
-      "team": "Levante UD",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Spain",
-      "goals": 5,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 14
     },
     {
       "slug": "patrik-schick",
@@ -1202,6 +1202,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "kylian-mbapp",
+      "name": "Kylian Mbappé",
+      "team": "Real Madrid CF",
+      "league": "Champions League",
+      "leagueCode": "CL",
+      "nationality": "France",
+      "goals": 8,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 6
+    },
+    {
       "slug": "nicolo-tresoldi",
       "name": "Nicolo Tresoldi",
       "team": "Club Brugge KV",
@@ -1212,18 +1224,6 @@
       "assists": 0,
       "penalties": 2,
       "playedMatches": 6
-    },
-    {
-      "slug": "kylian-mbapp",
-      "name": "Kylian Mbappé",
-      "team": "Real Madrid CF",
-      "league": "Champions League",
-      "leagueCode": "CL",
-      "nationality": "France",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 0,
-      "playedMatches": 5
     },
     {
       "slug": "erling-haaland",
@@ -1259,7 +1259,19 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
+    },
+    {
+      "slug": "sehrou-guirassy",
+      "name": "Sehrou Guirassy",
+      "team": "Borussia Dortmund",
+      "league": "Champions League",
+      "leagueCode": "CL",
+      "nationality": "Guinea",
+      "goals": 5,
+      "assists": 0,
+      "penalties": 2,
+      "playedMatches": 6
     },
     {
       "slug": "raphinha",
@@ -1286,18 +1298,6 @@
       "playedMatches": 6
     },
     {
-      "slug": "sehrou-guirassy",
-      "name": "Sehrou Guirassy",
-      "team": "Borussia Dortmund",
-      "league": "Champions League",
-      "leagueCode": "CL",
-      "nationality": "Guinea",
-      "goals": 4,
-      "assists": 0,
-      "penalties": 1,
-      "playedMatches": 5
-    },
-    {
       "slug": "ermedin-demirovic",
       "name": "Ermedin Demirovic",
       "team": "VfB Stuttgart",
@@ -1307,7 +1307,7 @@
       "goals": 4,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "slug": "ousmane-demb-l",
@@ -1389,9 +1389,21 @@
       "leagueCode": "CL",
       "nationality": "Uruguay",
       "goals": 3,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 6
+    },
+    {
+      "slug": "ayase-ueda",
+      "name": "Ayase Ueda",
+      "team": "Lille OSC",
+      "league": "Champions League",
+      "leagueCode": "CL",
+      "nationality": "Japan",
+      "goals": 3,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 5
+      "playedMatches": 4
     },
     {
       "slug": "karim-adeyemi",
@@ -1424,18 +1436,6 @@
       "league": "Champions League",
       "leagueCode": "CL",
       "nationality": "Argentina",
-      "goals": 3,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 5
-    },
-    {
-      "slug": "ferr-n-torres",
-      "name": "Ferrán Torres",
-      "team": "Paris Saint-Germain FC",
-      "league": "Champions League",
-      "leagueCode": "CL",
-      "nationality": "Spain",
       "goals": 3,
       "assists": 0,
       "penalties": 0,
