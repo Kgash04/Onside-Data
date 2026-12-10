@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:15:38.608Z",
+  "lastUpdated": "2026-12-10T22:10:35.371Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -1789,15 +1789,6 @@
         },
         {
           "position": 5,
-          "team": "Liverpool FC",
-          "played": 6,
-          "won": 4,
-          "draw": 1,
-          "lost": 1,
-          "points": 13
-        },
-        {
-          "position": 6,
           "team": "Real Betis Balompié",
           "played": 6,
           "won": 4,
@@ -1806,7 +1797,25 @@
           "points": 13
         },
         {
+          "position": 6,
+          "team": "Borussia Dortmund",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "points": 13
+        },
+        {
           "position": 7,
+          "team": "Liverpool FC",
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "points": 12
+        },
+        {
+          "position": 8,
           "team": "Sporting Clube de Portugal",
           "played": 6,
           "won": 3,
@@ -1815,17 +1824,8 @@
           "points": 11
         },
         {
-          "position": 8,
-          "team": "Arsenal FC",
-          "played": 6,
-          "won": 3,
-          "draw": 2,
-          "lost": 1,
-          "points": 11
-        },
-        {
           "position": 9,
-          "team": "Borussia Dortmund",
+          "team": "Arsenal FC",
           "played": 6,
           "won": 3,
           "draw": 2,
@@ -1852,15 +1852,6 @@
         },
         {
           "position": 12,
-          "team": "FC Internazionale Milano",
-          "played": 6,
-          "won": 3,
-          "draw": 1,
-          "lost": 2,
-          "points": 10
-        },
-        {
-          "position": 13,
           "team": "Galatasaray SK",
           "played": 6,
           "won": 3,
@@ -1869,8 +1860,17 @@
           "points": 10
         },
         {
+          "position": 13,
+          "team": "FC Internazionale Milano",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
           "position": 14,
-          "team": "Club Brugge KV",
+          "team": "FC Porto",
           "played": 6,
           "won": 3,
           "draw": 0,
@@ -1879,7 +1879,7 @@
         },
         {
           "position": 15,
-          "team": "Villarreal CF",
+          "team": "Club Brugge KV",
           "played": 6,
           "won": 3,
           "draw": 0,
@@ -1888,6 +1888,15 @@
         },
         {
           "position": 16,
+          "team": "Villarreal CF",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
+          "position": 17,
           "team": "Fenerbahçe SK",
           "played": 6,
           "won": 2,
@@ -1896,7 +1905,7 @@
           "points": 9
         },
         {
-          "position": 17,
+          "position": 18,
           "team": "FC Bayern München",
           "played": 6,
           "won": 2,
@@ -1905,7 +1914,7 @@
           "points": 8
         },
         {
-          "position": 18,
+          "position": 19,
           "team": "Club Atlético de Madrid",
           "played": 6,
           "won": 2,
@@ -1914,17 +1923,8 @@
           "points": 8
         },
         {
-          "position": 19,
-          "team": "Manchester United FC",
-          "played": 6,
-          "won": 2,
-          "draw": 2,
-          "lost": 2,
-          "points": 8
-        },
-        {
           "position": 20,
-          "team": "FK Bodø/Glimt",
+          "team": "Manchester United FC",
           "played": 6,
           "won": 2,
           "draw": 2,
@@ -1951,15 +1951,6 @@
         },
         {
           "position": 23,
-          "team": "FC Porto",
-          "played": 6,
-          "won": 2,
-          "draw": 1,
-          "lost": 3,
-          "points": 7
-        },
-        {
-          "position": 23,
           "team": "VfB Stuttgart",
           "played": 6,
           "won": 2,
@@ -1968,7 +1959,7 @@
           "points": 7
         },
         {
-          "position": 25,
+          "position": 24,
           "team": "Viking FK",
           "played": 6,
           "won": 2,
@@ -1977,7 +1968,7 @@
           "points": 7
         },
         {
-          "position": 26,
+          "position": 25,
           "team": "SSC Napoli",
           "played": 6,
           "won": 2,
@@ -1986,7 +1977,7 @@
           "points": 7
         },
         {
-          "position": 27,
+          "position": 26,
           "team": "RB Leipzig",
           "played": 6,
           "won": 2,
@@ -1995,8 +1986,17 @@
           "points": 7
         },
         {
-          "position": 28,
+          "position": 27,
           "team": "Lille OSC",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 28,
+          "team": "FK Bodø/Glimt",
           "played": 6,
           "won": 2,
           "draw": 1,
@@ -2014,6 +2014,15 @@
         },
         {
           "position": 30,
+          "team": "Racing Club de Lens",
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "points": 6
+        },
+        {
+          "position": 31,
           "team": "PSV",
           "played": 6,
           "won": 1,
@@ -2022,7 +2031,7 @@
           "points": 5
         },
         {
-          "position": 31,
+          "position": 32,
           "team": "SK Slavia Praha",
           "played": 6,
           "won": 1,
@@ -2031,17 +2040,8 @@
           "points": 4
         },
         {
-          "position": 32,
-          "team": "PAE AEK",
-          "played": 6,
-          "won": 1,
-          "draw": 1,
-          "lost": 4,
-          "points": 4
-        },
-        {
           "position": 33,
-          "team": "Racing Club de Lens",
+          "team": "PAE AEK",
           "played": 6,
           "won": 1,
           "draw": 1,
