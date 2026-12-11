@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:22:37.320Z",
+  "lastUpdated": "2026-12-11T23:51:52.390Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -431,7 +431,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "lex-berenguer",
@@ -455,7 +455,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "jude-bellingham",
@@ -791,7 +791,7 @@
       "goals": 8,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "anastasios-douvikas",
@@ -945,9 +945,9 @@
       "leagueCode": "SA",
       "nationality": "Italy",
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "christian-pulisic",
@@ -1019,7 +1019,7 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "louis-mafouta",
@@ -1067,7 +1067,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "abdallah-sima",
