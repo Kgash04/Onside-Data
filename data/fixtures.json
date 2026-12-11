@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T22:10:35.371Z",
+  "lastUpdated": "2026-12-11T23:01:59.471Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -334,13 +334,6 @@
       "name": "La Liga",
       "fixtures": [
         {
-          "homeTeam": "Elche CF",
-          "awayTeam": "Sevilla FC",
-          "utcDate": "2026-12-11T20:00:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Levante UD",
           "awayTeam": "Deportivo Alavés",
           "utcDate": "2026-12-12T13:00:00Z",
@@ -472,6 +465,13 @@
           "utcDate": "2026-12-21T20:00:00Z",
           "matchday": 17,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Rayo Vallecano de Madrid",
+          "awayTeam": "Club Atlético de Madrid",
+          "utcDate": "2027-01-02T13:00:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -514,11 +514,11 @@
         {
           "position": 5,
           "team": "Sevilla FC",
-          "played": 15,
+          "played": 16,
           "won": 7,
-          "draw": 4,
+          "draw": 5,
           "lost": 4,
-          "points": 25
+          "points": 26
         },
         {
           "position": 6,
@@ -640,11 +640,11 @@
         {
           "position": 19,
           "team": "Elche CF",
-          "played": 15,
+          "played": 16,
           "won": 2,
-          "draw": 5,
+          "draw": 6,
           "lost": 8,
-          "points": 11
+          "points": 12
         },
         {
           "position": 20,
@@ -661,13 +661,6 @@
       "code": "BL1",
       "name": "Bundesliga",
       "fixtures": [
-        {
-          "homeTeam": "Hamburger SV",
-          "awayTeam": "FC Schalke 04",
-          "utcDate": "2026-12-11T19:30:00Z",
-          "matchday": 13,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "SC Paderborn 07",
           "awayTeam": "SV 07 Elversberg",
@@ -800,6 +793,13 @@
           "utcDate": "2027-01-09T14:30:00Z",
           "matchday": 15,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "1. FC Köln",
+          "awayTeam": "SC Freiburg",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -896,10 +896,10 @@
         {
           "position": 11,
           "team": "Hamburger SV",
-          "played": 12,
+          "played": 13,
           "won": 5,
           "draw": 1,
-          "lost": 6,
+          "lost": 7,
           "points": 16
         },
         {
@@ -941,11 +941,11 @@
         {
           "position": 16,
           "team": "FC Schalke 04",
-          "played": 12,
-          "won": 1,
+          "played": 13,
+          "won": 2,
           "draw": 4,
           "lost": 7,
-          "points": 7
+          "points": 10
         },
         {
           "position": 17,
@@ -971,13 +971,6 @@
       "code": "SA",
       "name": "Serie A",
       "fixtures": [
-        {
-          "homeTeam": "Udinese Calcio",
-          "awayTeam": "Frosinone Calcio",
-          "utcDate": "2026-12-11T19:45:00Z",
-          "matchday": 15,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Cagliari Calcio",
           "awayTeam": "Venezia FC",
@@ -1110,6 +1103,13 @@
           "utcDate": "2026-12-20T19:45:00Z",
           "matchday": 16,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Cagliari Calcio",
+          "awayTeam": "Genoa CFC",
+          "utcDate": "2027-01-02T11:30:00Z",
+          "matchday": 17,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1161,11 +1161,11 @@
         {
           "position": 6,
           "team": "Frosinone Calcio",
-          "played": 14,
-          "won": 7,
+          "played": 15,
+          "won": 8,
           "draw": 3,
           "lost": 4,
-          "points": 24
+          "points": 27
         },
         {
           "position": 7,
@@ -1278,10 +1278,10 @@
         {
           "position": 19,
           "team": "Udinese Calcio",
-          "played": 14,
+          "played": 15,
           "won": 2,
           "draw": 3,
-          "lost": 9,
+          "lost": 10,
           "points": 9
         },
         {
@@ -1299,13 +1299,6 @@
       "code": "FL1",
       "name": "Ligue 1",
       "fixtures": [
-        {
-          "homeTeam": "AJ Auxerre",
-          "awayTeam": "Toulouse FC",
-          "utcDate": "2026-12-11T19:45:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Paris Saint-Germain FC",
           "awayTeam": "Paris FC",
@@ -1438,6 +1431,13 @@
           "utcDate": "2027-01-16T16:15:00Z",
           "matchday": 16,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Stade Rennais FC 1901",
+          "awayTeam": "Racing Club de Lens",
+          "utcDate": "2027-01-16T19:45:00Z",
+          "matchday": 16,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1533,20 +1533,20 @@
         },
         {
           "position": 11,
+          "team": "Toulouse FC",
+          "played": 14,
+          "won": 4,
+          "draw": 6,
+          "lost": 4,
+          "points": 18
+        },
+        {
+          "position": 12,
           "team": "Racing Club de Lens",
           "played": 13,
           "won": 5,
           "draw": 2,
           "lost": 6,
-          "points": 17
-        },
-        {
-          "position": 12,
-          "team": "Toulouse FC",
-          "played": 13,
-          "won": 4,
-          "draw": 5,
-          "lost": 4,
           "points": 17
         },
         {
@@ -1570,11 +1570,11 @@
         {
           "position": 15,
           "team": "AJ Auxerre",
-          "played": 13,
+          "played": 14,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 7,
-          "points": 12
+          "points": 13
         },
         {
           "position": 16,
