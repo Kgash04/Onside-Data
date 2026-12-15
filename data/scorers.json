@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T22:06:51.931Z",
+  "lastUpdated": "2026-12-15T02:30:09.262Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -62,6 +62,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "oliver-mcburnie",
+      "name": "Oliver McBurnie",
+      "team": "Hull City AFC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Scotland",
+      "goals": 7,
+      "assists": 3,
+      "penalties": 3,
+      "playedMatches": 14
+    },
+    {
       "slug": "marcus-tavernier",
       "name": "Marcus Tavernier",
       "team": "AFC Bournemouth",
@@ -120,18 +132,6 @@
       "assists": 5,
       "penalties": 0,
       "playedMatches": 15
-    },
-    {
-      "slug": "oliver-mcburnie",
-      "name": "Oliver McBurnie",
-      "team": "Hull City AFC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Scotland",
-      "goals": 6,
-      "assists": 3,
-      "penalties": 2,
-      "playedMatches": 13
     },
     {
       "slug": "kai-havertz",
@@ -321,9 +321,9 @@
       "leagueCode": "PD",
       "nationality": "Spain",
       "goals": 8,
-      "assists": 0,
+      "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "alejandro-grimaldo",
@@ -743,7 +743,7 @@
       "goals": 12,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "nikola-krstovi",
@@ -752,10 +752,10 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "Montenegro",
-      "goals": 9,
+      "goals": 10,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "marcus-thuram-ulien",
@@ -875,7 +875,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "mateo-pellegrino",
