@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T01:00:18.621Z",
+  "lastUpdated": "2026-12-16T02:02:38.532Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -972,20 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "Atalanta BC",
-          "awayTeam": "Genoa CFC",
-          "utcDate": "2026-12-14T17:30:00Z",
-          "matchday": 15,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Juventus FC",
-          "awayTeam": "AC Monza",
-          "utcDate": "2026-12-14T19:45:00Z",
-          "matchday": 15,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Frosinone Calcio",
           "awayTeam": "SS Lazio",
           "utcDate": "2026-12-18T17:30:00Z",
@@ -1108,6 +1094,20 @@
           "homeTeam": "Como 1907",
           "awayTeam": "US Lecce",
           "utcDate": "2027-01-03T14:00:00Z",
+          "matchday": 17,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Parma Calcio 1913",
+          "awayTeam": "SSC Napoli",
+          "utcDate": "2027-01-03T17:00:00Z",
+          "matchday": 17,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Bologna FC 1909",
+          "awayTeam": "Juventus FC",
+          "utcDate": "2027-01-03T19:45:00Z",
           "matchday": 17,
           "status": "TIMED"
         }
