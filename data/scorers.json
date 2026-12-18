@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T19:11:33.452Z",
+  "lastUpdated": "2026-12-18T23:55:52.360Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -638,6 +638,18 @@
       "playedMatches": 11
     },
     {
+      "slug": "luis-d-az",
+      "name": "Luis Díaz",
+      "team": "FC Bayern München",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Colombia",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 10
+    },
+    {
       "slug": "antonio-nusa",
       "name": "Antonio Nusa",
       "team": "RB Leipzig",
@@ -698,28 +710,16 @@
       "playedMatches": 13
     },
     {
-      "slug": "luis-d-az",
-      "name": "Luis Díaz",
+      "slug": "dayot-upamecano",
+      "name": "Dayot Upamecano",
       "team": "FC Bayern München",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "Colombia",
+      "nationality": "France",
       "goals": 4,
-      "assists": 1,
+      "assists": 0,
       "penalties": 0,
-      "playedMatches": 10
-    },
-    {
-      "slug": "eren-dinkci",
-      "name": "Eren Dinkci",
-      "team": "SV Werder Bremen",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "Turkey",
-      "goals": 4,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 13
     },
     {
       "slug": "donyell-malen",
@@ -764,7 +764,7 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "France",
-      "goals": 9,
+      "goals": 10,
       "assists": 3,
       "penalties": 0,
       "playedMatches": 16
@@ -776,8 +776,8 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "Italy",
-      "goals": 8,
-      "assists": 1,
+      "goals": 9,
+      "assists": 2,
       "penalties": 0,
       "playedMatches": 16
     },
@@ -788,9 +788,9 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "Italy",
-      "goals": 8,
+      "goals": 9,
       "assists": 0,
-      "penalties": 0,
+      "penalties": 1,
       "playedMatches": 14
     },
     {
@@ -813,7 +813,7 @@
       "leagueCode": "SA",
       "nationality": "Argentina",
       "goals": 7,
-      "assists": 3,
+      "assists": 5,
       "penalties": 0,
       "playedMatches": 11
     },
