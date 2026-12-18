@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T13:13:47.868Z",
+  "lastUpdated": "2026-12-18T19:11:33.452Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -503,7 +503,7 @@
       "goals": 11,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "younes-ebnoutalib",
@@ -551,7 +551,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "michael-gregoritsch",
@@ -707,7 +707,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "slug": "eren-dinkci",
@@ -719,7 +719,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "donyell-malen",
@@ -767,7 +767,7 @@
       "goals": 9,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "francesco-esposito",
@@ -779,7 +779,7 @@
       "goals": 8,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "antonio-raimondo",
@@ -791,7 +791,7 @@
       "goals": 8,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "anastasios-douvikas",
@@ -815,7 +815,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "slug": "tijjani-noslin",
@@ -827,7 +827,7 @@
       "goals": 7,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "alphadjo-cisse",
@@ -866,6 +866,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "davide-frattesi",
+      "name": "Davide Frattesi",
+      "team": "SS Lazio",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "Italy",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 16
+    },
+    {
       "slug": "milutin-osmaji",
       "name": "Milutin Osmajić",
       "team": "Genoa CFC",
@@ -902,16 +914,16 @@
       "playedMatches": 15
     },
     {
-      "slug": "davide-frattesi",
-      "name": "Davide Frattesi",
+      "slug": "gustav-isaksen",
+      "name": "Gustav Isaksen",
       "team": "SS Lazio",
       "league": "Serie A",
       "leagueCode": "SA",
-      "nationality": "Italy",
-      "goals": 5,
-      "assists": 0,
+      "nationality": "Denmark",
+      "goals": 6,
+      "assists": 4,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "matias-soule",
@@ -946,18 +958,6 @@
       "nationality": "Italy",
       "goals": 5,
       "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
-    },
-    {
-      "slug": "giacomo-cal",
-      "name": "Giacomo Calò",
-      "team": "Frosinone Calcio",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "Italy",
-      "goals": 5,
-      "assists": 2,
       "penalties": 1,
       "playedMatches": 15
     },
