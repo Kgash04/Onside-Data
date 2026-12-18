@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T18:41:52.715Z",
+  "lastUpdated": "2026-12-18T23:26:22.232Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -662,13 +662,6 @@
       "name": "Bundesliga",
       "fixtures": [
         {
-          "homeTeam": "FC Bayern München",
-          "awayTeam": "SV Werder Bremen",
-          "utcDate": "2026-12-18T19:30:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "SV 07 Elversberg",
           "awayTeam": "Hamburger SV",
           "utcDate": "2026-12-19T14:30:00Z",
@@ -800,6 +793,13 @@
           "utcDate": "2027-01-12T19:30:00Z",
           "matchday": 16,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Augsburg",
+          "awayTeam": "Borussia Mönchengladbach",
+          "utcDate": "2027-01-12T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -814,6 +814,15 @@
         },
         {
           "position": 2,
+          "team": "FC Bayern München",
+          "played": 14,
+          "won": 8,
+          "draw": 5,
+          "lost": 1,
+          "points": 29
+        },
+        {
+          "position": 3,
           "team": "Bayer 04 Leverkusen",
           "played": 13,
           "won": 9,
@@ -822,22 +831,13 @@
           "points": 28
         },
         {
-          "position": 3,
+          "position": 4,
           "team": "SC Freiburg",
           "played": 13,
           "won": 8,
           "draw": 3,
           "lost": 2,
           "points": 27
-        },
-        {
-          "position": 4,
-          "team": "FC Bayern München",
-          "played": 13,
-          "won": 7,
-          "draw": 5,
-          "lost": 1,
-          "points": 26
         },
         {
           "position": 5,
@@ -860,10 +860,10 @@
         {
           "position": 7,
           "team": "SV Werder Bremen",
-          "played": 13,
+          "played": 14,
           "won": 5,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "points": 19
         },
         {
@@ -971,13 +971,6 @@
       "code": "SA",
       "name": "Serie A",
       "fixtures": [
-        {
-          "homeTeam": "US Lecce",
-          "awayTeam": "FC Internazionale Milano",
-          "utcDate": "2026-12-18T19:45:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "US Sassuolo Calcio",
           "awayTeam": "Parma Calcio 1913",
@@ -1110,6 +1103,13 @@
           "utcDate": "2027-01-05T17:30:00Z",
           "matchday": 18,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Venezia FC",
+          "awayTeam": "AS Roma",
+          "utcDate": "2027-01-05T17:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1125,11 +1125,11 @@
         {
           "position": 2,
           "team": "FC Internazionale Milano",
-          "played": 15,
-          "won": 10,
+          "played": 16,
+          "won": 11,
           "draw": 4,
           "lost": 1,
-          "points": 34
+          "points": 37
         },
         {
           "position": 3,
@@ -1242,10 +1242,10 @@
         {
           "position": 15,
           "team": "US Lecce",
-          "played": 15,
+          "played": 16,
           "won": 4,
           "draw": 1,
-          "lost": 10,
+          "lost": 11,
           "points": 13
         },
         {
