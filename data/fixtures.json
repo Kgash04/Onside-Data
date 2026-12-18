@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:15:21.068Z",
+  "lastUpdated": "2026-12-18T18:41:52.715Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -972,13 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "Frosinone Calcio",
-          "awayTeam": "SS Lazio",
-          "utcDate": "2026-12-18T17:30:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "US Lecce",
           "awayTeam": "FC Internazionale Milano",
           "utcDate": "2026-12-18T19:45:00Z",
@@ -1110,17 +1103,24 @@
           "utcDate": "2027-01-03T19:45:00Z",
           "matchday": 17,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Genoa CFC",
+          "awayTeam": "AC Monza",
+          "utcDate": "2027-01-05T17:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
           "team": "SS Lazio",
-          "played": 15,
-          "won": 12,
+          "played": 16,
+          "won": 13,
           "draw": 3,
           "lost": 0,
-          "points": 39
+          "points": 42
         },
         {
           "position": 2,
@@ -1161,10 +1161,10 @@
         {
           "position": 6,
           "team": "Frosinone Calcio",
-          "played": 15,
+          "played": 16,
           "won": 8,
           "draw": 3,
-          "lost": 4,
+          "lost": 5,
           "points": 27
         },
         {
