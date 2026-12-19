@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:42:14.188Z",
+  "lastUpdated": "2026-12-19T23:21:08.331Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -248,10 +248,10 @@
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "Brazil",
-      "goals": 22,
-      "assists": 3,
+      "goals": 24,
+      "assists": 4,
       "penalties": 5,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "kylian-mbapp",
@@ -299,7 +299,7 @@
       "goals": 10,
       "assists": 6,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "ante-budimir",
@@ -419,7 +419,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "fer-ni-o",
@@ -554,6 +554,18 @@
       "playedMatches": 14
     },
     {
+      "slug": "christopher-nkunku",
+      "name": "Christopher Nkunku",
+      "team": "RB Leipzig",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "France",
+      "goals": 8,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 13
+    },
+    {
       "slug": "michael-olise",
       "name": "Michael Olise",
       "team": "FC Bayern München",
@@ -587,18 +599,6 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
-    },
-    {
-      "slug": "christopher-nkunku",
-      "name": "Christopher Nkunku",
-      "team": "RB Leipzig",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "France",
-      "goals": 7,
-      "assists": 3,
-      "penalties": 1,
       "playedMatches": 13
     },
     {
@@ -731,7 +731,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "gustavo-varela",
@@ -935,7 +935,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "rodrigo-mora",
@@ -947,7 +947,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "nico-paz",
