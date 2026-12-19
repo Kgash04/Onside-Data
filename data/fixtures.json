@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:10:11.043Z",
+  "lastUpdated": "2026-12-19T22:51:29.359Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -334,13 +334,6 @@
       "name": "La Liga",
       "fixtures": [
         {
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "Real Sociedad de Fútbol",
-          "utcDate": "2026-12-19T20:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Rayo Vallecano de Madrid",
           "awayTeam": "Málaga CF",
           "utcDate": "2026-12-20T13:00:00Z",
@@ -472,17 +465,24 @@
           "utcDate": "2027-01-09T15:15:00Z",
           "matchday": 19,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Valencia CF",
+          "awayTeam": "Málaga CF",
+          "utcDate": "2027-01-09T17:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
           "team": "FC Barcelona",
-          "played": 17,
-          "won": 16,
+          "played": 18,
+          "won": 17,
           "draw": 0,
           "lost": 1,
-          "points": 48
+          "points": 51
         },
         {
           "position": 2,
@@ -524,18 +524,18 @@
           "position": 6,
           "team": "Villarreal CF",
           "played": 17,
-          "won": 7,
-          "draw": 4,
+          "won": 8,
+          "draw": 3,
           "lost": 6,
-          "points": 25
+          "points": 27
         },
         {
           "position": 7,
           "team": "Real Sociedad de Fútbol",
-          "played": 17,
+          "played": 18,
           "won": 8,
           "draw": 1,
-          "lost": 8,
+          "lost": 9,
           "points": 25
         },
         {
@@ -576,20 +576,20 @@
         },
         {
           "position": 12,
-          "team": "CA Osasuna",
-          "played": 17,
-          "won": 5,
-          "draw": 5,
-          "lost": 7,
-          "points": 20
-        },
-        {
-          "position": 13,
           "team": "RC Deportivo La Coruña",
           "played": 16,
           "won": 4,
           "draw": 7,
           "lost": 5,
+          "points": 19
+        },
+        {
+          "position": 13,
+          "team": "CA Osasuna",
+          "played": 17,
+          "won": 5,
+          "draw": 4,
+          "lost": 8,
           "points": 19
         },
         {
@@ -972,13 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "AS Roma",
-          "awayTeam": "Juventus FC",
-          "utcDate": "2026-12-19T19:45:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "ACF Fiorentina",
           "awayTeam": "Bologna FC 1909",
           "utcDate": "2026-12-20T11:30:00Z",
@@ -1110,6 +1103,13 @@
           "utcDate": "2027-01-06T11:30:00Z",
           "matchday": 18,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Frosinone Calcio",
+          "awayTeam": "Bologna FC 1909",
+          "utcDate": "2027-01-06T14:00:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1135,18 +1135,18 @@
           "position": 3,
           "team": "AC Milan",
           "played": 16,
-          "won": 11,
-          "draw": 4,
+          "won": 10,
+          "draw": 5,
           "lost": 1,
-          "points": 37
+          "points": 35
         },
         {
           "position": 4,
           "team": "AS Roma",
-          "played": 15,
+          "played": 16,
           "won": 10,
           "draw": 3,
-          "lost": 2,
+          "lost": 3,
           "points": 33
         },
         {
@@ -1154,13 +1154,13 @@
           "team": "Como 1907",
           "played": 16,
           "won": 10,
-          "draw": 2,
-          "lost": 4,
-          "points": 32
+          "draw": 3,
+          "lost": 3,
+          "points": 33
         },
         {
           "position": 6,
-          "team": "Frosinone Calcio",
+          "team": "Juventus FC",
           "played": 16,
           "won": 8,
           "draw": 3,
@@ -1169,12 +1169,12 @@
         },
         {
           "position": 7,
-          "team": "Juventus FC",
-          "played": 15,
-          "won": 7,
+          "team": "Frosinone Calcio",
+          "played": 16,
+          "won": 8,
           "draw": 3,
           "lost": 5,
-          "points": 24
+          "points": 27
         },
         {
           "position": 8,
