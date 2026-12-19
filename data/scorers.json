@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T12:40:58.505Z",
+  "lastUpdated": "2026-12-19T18:42:14.188Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -8,10 +8,22 @@
       "league": "Premier League",
       "leagueCode": "PL",
       "nationality": "Norway",
-      "goals": 13,
+      "goals": 15,
       "assists": 0,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "slug": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 9,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "slug": "nicolas-jackson",
@@ -24,6 +36,18 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 14
+    },
+    {
+      "slug": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "team": "Newcastle United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 8,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "slug": "thierno-barry",
@@ -47,18 +71,6 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 14
-    },
-    {
-      "slug": "dominic-calvert-lewin",
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 7,
-      "assists": 2,
-      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -83,7 +95,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "morgan-rogers",
@@ -96,18 +108,6 @@
       "assists": 2,
       "penalties": 0,
       "playedMatches": 15
-    },
-    {
-      "slug": "harvey-barnes",
-      "name": "Harvey Barnes",
-      "team": "Newcastle United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 16
     },
     {
       "slug": "alysson",
@@ -131,7 +131,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "kai-havertz",
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "pascal-gro",
@@ -311,7 +311,7 @@
       "goals": 10,
       "assists": 0,
       "penalties": 5,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "roberto-fern-ndez",
@@ -320,10 +320,22 @@
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "Spain",
-      "goals": 8,
+      "goals": 9,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
+    },
+    {
+      "slug": "georges-mikautadze",
+      "name": "Georges Mikautadze",
+      "team": "Villarreal CF",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Georgia",
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 17
     },
     {
       "slug": "alejandro-grimaldo",
@@ -396,18 +408,6 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 12
-    },
-    {
-      "slug": "georges-mikautadze",
-      "name": "Georges Mikautadze",
-      "team": "Villarreal CF",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Georgia",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 16
     },
     {
       "slug": "luka-su-i",
@@ -488,10 +488,10 @@
       "league": "Bundesliga",
       "leagueCode": "BL1",
       "nationality": "Czech Republic",
-      "goals": 13,
+      "goals": 14,
       "assists": 2,
-      "penalties": 2,
-      "playedMatches": 13
+      "penalties": 3,
+      "playedMatches": 14
     },
     {
       "slug": "niclas-f-llkrug",
@@ -506,6 +506,18 @@
       "playedMatches": 14
     },
     {
+      "slug": "phillip-tietz",
+      "name": "Phillip Tietz",
+      "team": "1. FSV Mainz 05",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Germany",
+      "goals": 9,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 14
+    },
+    {
       "slug": "younes-ebnoutalib",
       "name": "Younes Ebnoutalib",
       "team": "Eintracht Frankfurt",
@@ -515,7 +527,7 @@
       "goals": 8,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "igor-matanovic",
@@ -530,16 +542,16 @@
       "playedMatches": 13
     },
     {
-      "slug": "phillip-tietz",
-      "name": "Phillip Tietz",
-      "team": "1. FSV Mainz 05",
+      "slug": "michael-gregoritsch",
+      "name": "Michael Gregoritsch",
+      "team": "FC Augsburg",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "Germany",
+      "nationality": "Austria",
       "goals": 8,
       "assists": 0,
-      "penalties": 0,
-      "playedMatches": 13
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "slug": "michael-olise",
@@ -554,14 +566,14 @@
       "playedMatches": 12
     },
     {
-      "slug": "michael-gregoritsch",
-      "name": "Michael Gregoritsch",
-      "team": "FC Augsburg",
+      "slug": "said-el-mala",
+      "name": "Said El Mala",
+      "team": "1. FC Köln",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "Austria",
+      "nationality": "Germany",
       "goals": 7,
-      "assists": 0,
+      "assists": 4,
       "penalties": 1,
       "playedMatches": 13
     },
@@ -578,16 +590,16 @@
       "playedMatches": 13
     },
     {
-      "slug": "said-el-mala",
-      "name": "Said El Mala",
-      "team": "1. FC Köln",
+      "slug": "christopher-nkunku",
+      "name": "Christopher Nkunku",
+      "team": "RB Leipzig",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "Germany",
-      "goals": 6,
-      "assists": 4,
+      "nationality": "France",
+      "goals": 7,
+      "assists": 3,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "yuito-suzuki",
@@ -611,19 +623,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 13
-    },
-    {
-      "slug": "christopher-nkunku",
-      "name": "Christopher Nkunku",
-      "team": "RB Leipzig",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "France",
-      "goals": 6,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 14
     },
     {
       "slug": "romulo-cruz",
@@ -635,7 +635,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "luis-d-az",
@@ -657,9 +657,9 @@
       "leagueCode": "BL1",
       "nationality": "Norway",
       "goals": 5,
-      "assists": 7,
+      "assists": 8,
       "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "sehrou-guirassy",
@@ -671,7 +671,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "slug": "ermedin-demirovic",
@@ -695,7 +695,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "stefano-marino",
@@ -707,19 +707,19 @@
       "goals": 5,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
-      "slug": "dayot-upamecano",
-      "name": "Dayot Upamecano",
-      "team": "FC Bayern München",
+      "slug": "francis-onyeka",
+      "name": "Francis Onyeka",
+      "team": "SV 07 Elversberg",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "France",
-      "goals": 4,
-      "assists": 0,
+      "nationality": "Germany",
+      "goals": 5,
+      "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 12
     },
     {
       "slug": "donyell-malen",
@@ -803,7 +803,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "lautaro-mart-nez",
@@ -830,6 +830,18 @@
       "playedMatches": 16
     },
     {
+      "slug": "christian-pulisic",
+      "name": "Christian Pulisic",
+      "team": "AC Milan",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "USA",
+      "goals": 7,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 16
+    },
+    {
       "slug": "alphadjo-cisse",
       "name": "Alphadjo Cisse",
       "team": "AC Milan",
@@ -839,7 +851,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "adrien-rabiot",
@@ -902,18 +914,6 @@
       "playedMatches": 15
     },
     {
-      "slug": "christian-pulisic",
-      "name": "Christian Pulisic",
-      "team": "AC Milan",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "USA",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 15
-    },
-    {
       "slug": "gustav-isaksen",
       "name": "Gustav Isaksen",
       "team": "SS Lazio",
@@ -950,16 +950,16 @@
       "playedMatches": 15
     },
     {
-      "slug": "daniel-maldini",
-      "name": "Daniel Maldini",
-      "team": "Cagliari Calcio",
+      "slug": "nico-paz",
+      "name": "Nico Paz",
+      "team": "Como 1907",
       "league": "Serie A",
       "leagueCode": "SA",
-      "nationality": "Italy",
+      "nationality": "Argentina",
       "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
+      "assists": 5,
+      "penalties": 0,
+      "playedMatches": 16
     },
     {
       "slug": "esteban-lepaul",
