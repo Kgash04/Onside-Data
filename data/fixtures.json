@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T22:51:29.359Z",
+  "lastUpdated": "2026-12-20T11:48:55.201Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -972,13 +972,6 @@
       "name": "Serie A",
       "fixtures": [
         {
-          "homeTeam": "ACF Fiorentina",
-          "awayTeam": "Bologna FC 1909",
-          "utcDate": "2026-12-20T11:30:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Torino FC",
           "awayTeam": "Cagliari Calcio",
           "utcDate": "2026-12-20T14:00:00Z",
@@ -1110,6 +1103,13 @@
           "utcDate": "2027-01-06T14:00:00Z",
           "matchday": 18,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "US Lecce",
+          "awayTeam": "Parma Calcio 1913",
+          "utcDate": "2027-01-06T14:00:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1179,11 +1179,11 @@
         {
           "position": 8,
           "team": "Bologna FC 1909",
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
-          "points": 22
+          "points": 23
         },
         {
           "position": 9,
@@ -1250,21 +1250,21 @@
         },
         {
           "position": 16,
+          "team": "ACF Fiorentina",
+          "played": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
+          "points": 13
+        },
+        {
+          "position": 17,
           "team": "US Lecce",
           "played": 16,
           "won": 4,
           "draw": 1,
           "lost": 11,
           "points": 13
-        },
-        {
-          "position": 17,
-          "team": "ACF Fiorentina",
-          "played": 15,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "points": 12
         },
         {
           "position": 18,
