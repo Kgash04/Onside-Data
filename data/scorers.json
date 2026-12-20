@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:44:56.547Z",
+  "lastUpdated": "2026-12-20T23:47:34.666Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -260,10 +260,10 @@
       "league": "La Liga",
       "leagueCode": "PD",
       "nationality": "France",
-      "goals": 15,
-      "assists": 3,
-      "penalties": 4,
-      "playedMatches": 17
+      "goals": 17,
+      "assists": 4,
+      "penalties": 5,
+      "playedMatches": 18
     },
     {
       "slug": "yassir-zabiri",
@@ -350,6 +350,18 @@
       "playedMatches": 17
     },
     {
+      "slug": "lucas-boy",
+      "name": "Lucas Boyé",
+      "team": "Deportivo Alavés",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Argentina",
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 16
+    },
+    {
       "slug": "alejandro-grimaldo",
       "name": "Alejandro Grimaldo",
       "team": "Club Atlético de Madrid",
@@ -371,7 +383,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "lex-baena",
@@ -398,16 +410,16 @@
       "playedMatches": 16
     },
     {
-      "slug": "lucas-boy",
-      "name": "Lucas Boyé",
-      "team": "Deportivo Alavés",
+      "slug": "jude-bellingham",
+      "name": "Jude Bellingham",
+      "team": "Real Madrid CF",
       "league": "La Liga",
       "leagueCode": "PD",
-      "nationality": "Argentina",
-      "goals": 7,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 16
+      "nationality": "England",
+      "goals": 6,
+      "assists": 6,
+      "penalties": 0,
+      "playedMatches": 17
     },
     {
       "slug": "luka-su-i",
@@ -446,6 +458,18 @@
       "playedMatches": 16
     },
     {
+      "slug": "toni-mart-nez",
+      "name": "Toni Martínez",
+      "team": "Deportivo Alavés",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 6,
+      "assists": 0,
+      "penalties": 3,
+      "playedMatches": 16
+    },
+    {
       "slug": "isaac",
       "name": "Isaac",
       "team": "Sevilla FC",
@@ -456,30 +480,6 @@
       "assists": 2,
       "penalties": 0,
       "playedMatches": 16
-    },
-    {
-      "slug": "jude-bellingham",
-      "name": "Jude Bellingham",
-      "team": "Real Madrid CF",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "England",
-      "goals": 5,
-      "assists": 6,
-      "penalties": 0,
-      "playedMatches": 16
-    },
-    {
-      "slug": "giuliano-simeone",
-      "name": "Giuliano Simeone",
-      "team": "Club Atlético de Madrid",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Argentina",
-      "goals": 5,
-      "assists": 3,
-      "penalties": 0,
-      "playedMatches": 18
     },
     {
       "slug": "patrik-schick",
@@ -752,10 +752,10 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "Montenegro",
-      "goals": 10,
+      "goals": 11,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "marcus-thuram-ulien",
