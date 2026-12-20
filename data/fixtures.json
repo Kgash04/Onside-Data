@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:11:44.507Z",
+  "lastUpdated": "2026-12-20T23:11:44.374Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -334,13 +334,6 @@
       "name": "La Liga",
       "fixtures": [
         {
-          "homeTeam": "RC Deportivo La Coruña",
-          "awayTeam": "Real Madrid CF",
-          "utcDate": "2026-12-20T20:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
           "homeTeam": "Athletic Club",
           "awayTeam": "Real Betis Balompié",
           "utcDate": "2026-12-21T20:00:00Z",
@@ -472,6 +465,13 @@
           "utcDate": "2027-01-10T17:30:00Z",
           "matchday": 19,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "CA Osasuna",
+          "awayTeam": "FC Barcelona",
+          "utcDate": "2027-01-10T20:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -487,11 +487,11 @@
         {
           "position": 2,
           "team": "Real Madrid CF",
-          "played": 17,
-          "won": 13,
+          "played": 18,
+          "won": 14,
           "draw": 1,
           "lost": 3,
-          "points": 40
+          "points": 43
         },
         {
           "position": 3,
@@ -551,10 +551,10 @@
           "position": 9,
           "team": "Deportivo Alavés",
           "played": 17,
-          "won": 5,
-          "draw": 7,
+          "won": 6,
+          "draw": 6,
           "lost": 5,
-          "points": 22
+          "points": 24
         },
         {
           "position": 10,
@@ -586,10 +586,10 @@
         {
           "position": 13,
           "team": "RC Deportivo La Coruña",
-          "played": 16,
+          "played": 17,
           "won": 4,
           "draw": 7,
-          "lost": 5,
+          "lost": 6,
           "points": 19
         },
         {
@@ -612,6 +612,15 @@
         },
         {
           "position": 16,
+          "team": "Getafe CF",
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "points": 16
+        },
+        {
+          "position": 17,
           "team": "RC Celta de Vigo",
           "played": 17,
           "won": 2,
@@ -620,31 +629,22 @@
           "points": 14
         },
         {
-          "position": 17,
+          "position": 18,
           "team": "Levante UD",
           "played": 17,
           "won": 2,
-          "draw": 8,
-          "lost": 7,
-          "points": 14
-        },
-        {
-          "position": 18,
-          "team": "Getafe CF",
-          "played": 17,
-          "won": 3,
-          "draw": 5,
-          "lost": 9,
-          "points": 14
+          "draw": 7,
+          "lost": 8,
+          "points": 13
         },
         {
           "position": 19,
           "team": "Elche CF",
           "played": 17,
           "won": 2,
-          "draw": 7,
-          "lost": 8,
-          "points": 13
+          "draw": 6,
+          "lost": 9,
+          "points": 12
         },
         {
           "position": 20,
@@ -661,13 +661,6 @@
       "code": "BL1",
       "name": "Bundesliga",
       "fixtures": [
-        {
-          "homeTeam": "FC Schalke 04",
-          "awayTeam": "Borussia Mönchengladbach",
-          "utcDate": "2026-12-20T18:30:00Z",
-          "matchday": 14,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Borussia Dortmund",
           "awayTeam": "1. FSV Mainz 05",
@@ -800,6 +793,13 @@
           "utcDate": "2027-01-15T19:30:00Z",
           "matchday": 17,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "SC Paderborn 07",
+          "awayTeam": "1. FC Köln",
+          "utcDate": "2027-01-16T14:30:00Z",
+          "matchday": 17,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -877,20 +877,20 @@
         },
         {
           "position": 9,
-          "team": "SV Werder Bremen",
-          "played": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "points": 19
-        },
-        {
-          "position": 10,
           "team": "TSG 1899 Hoffenheim",
           "played": 14,
           "won": 6,
           "draw": 1,
           "lost": 7,
+          "points": 19
+        },
+        {
+          "position": 9,
+          "team": "SV Werder Bremen",
+          "played": 14,
+          "won": 5,
+          "draw": 4,
+          "lost": 5,
           "points": 19
         },
         {
@@ -941,11 +941,11 @@
         {
           "position": 16,
           "team": "FC Schalke 04",
-          "played": 13,
-          "won": 2,
+          "played": 14,
+          "won": 3,
           "draw": 4,
           "lost": 7,
-          "points": 10
+          "points": 13
         },
         {
           "position": 17,
@@ -959,10 +959,10 @@
         {
           "position": 18,
           "team": "Borussia Mönchengladbach",
-          "played": 13,
+          "played": 14,
           "won": 1,
           "draw": 3,
-          "lost": 9,
+          "lost": 10,
           "points": 6
         }
       ]
@@ -971,13 +971,6 @@
       "code": "SA",
       "name": "Serie A",
       "fixtures": [
-        {
-          "homeTeam": "Atalanta BC",
-          "awayTeam": "SSC Napoli",
-          "utcDate": "2026-12-20T19:45:00Z",
-          "matchday": 16,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Cagliari Calcio",
           "awayTeam": "Genoa CFC",
@@ -1110,6 +1103,13 @@
           "utcDate": "2027-01-07T17:30:00Z",
           "matchday": 18,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "SSC Napoli",
+          "awayTeam": "Cagliari Calcio",
+          "utcDate": "2027-01-07T19:45:00Z",
+          "matchday": 18,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -1188,20 +1188,20 @@
         {
           "position": 9,
           "team": "Atalanta BC",
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
-          "points": 22
+          "points": 23
         },
         {
           "position": 10,
           "team": "SSC Napoli",
-          "played": 15,
+          "played": 16,
           "won": 5,
-          "draw": 5,
+          "draw": 6,
           "lost": 5,
-          "points": 20
+          "points": 21
         },
         {
           "position": 11,
@@ -1223,16 +1223,16 @@
         },
         {
           "position": 13,
-          "team": "Genoa CFC",
+          "team": "Cagliari Calcio",
           "played": 16,
           "won": 5,
-          "draw": 3,
-          "lost": 8,
-          "points": 18
+          "draw": 2,
+          "lost": 9,
+          "points": 17
         },
         {
           "position": 14,
-          "team": "Cagliari Calcio",
+          "team": "Genoa CFC",
           "played": 16,
           "won": 5,
           "draw": 2,
@@ -1268,6 +1268,15 @@
         },
         {
           "position": 18,
+          "team": "Udinese Calcio",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "points": 12
+        },
+        {
+          "position": 19,
           "team": "Venezia FC",
           "played": 16,
           "won": 3,
@@ -1276,22 +1285,13 @@
           "points": 11
         },
         {
-          "position": 19,
+          "position": 20,
           "team": "Parma Calcio 1913",
           "played": 16,
           "won": 3,
           "draw": 2,
           "lost": 11,
           "points": 11
-        },
-        {
-          "position": 20,
-          "team": "Udinese Calcio",
-          "played": 16,
-          "won": 2,
-          "draw": 4,
-          "lost": 10,
-          "points": 10
         }
       ]
     },
