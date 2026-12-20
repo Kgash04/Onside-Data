@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T23:21:08.331Z",
+  "lastUpdated": "2026-12-20T12:46:44.230Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -383,7 +383,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "lucas-boy",
@@ -407,7 +407,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "luka-su-i",
@@ -806,6 +806,18 @@
       "playedMatches": 16
     },
     {
+      "slug": "mateo-pellegrino",
+      "name": "Mateo Pellegrino",
+      "team": "ACF Fiorentina",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "nationality": "Argentina",
+      "goals": 7,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 16
+    },
+    {
       "slug": "lautaro-mart-nez",
       "name": "Lautaro Martínez",
       "team": "FC Internazionale Milano",
@@ -900,18 +912,6 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 14
-    },
-    {
-      "slug": "mateo-pellegrino",
-      "name": "Mateo Pellegrino",
-      "team": "ACF Fiorentina",
-      "league": "Serie A",
-      "leagueCode": "SA",
-      "nationality": "Argentina",
-      "goals": 6,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 15
     },
     {
       "slug": "gustav-isaksen",
