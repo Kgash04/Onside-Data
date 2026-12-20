@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T12:46:44.230Z",
+  "lastUpdated": "2026-12-20T18:44:56.547Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -59,7 +59,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "alexander-isak",
@@ -74,6 +74,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "team": "Manchester United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Portugal",
+      "goals": 7,
+      "assists": 4,
+      "penalties": 3,
+      "playedMatches": 16
+    },
+    {
       "slug": "oliver-mcburnie",
       "name": "Oliver McBurnie",
       "team": "Hull City AFC",
@@ -84,6 +96,18 @@
       "assists": 3,
       "penalties": 3,
       "playedMatches": 14
+    },
+    {
+      "slug": "kai-havertz",
+      "name": "Kai Havertz",
+      "team": "Arsenal FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Germany",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "slug": "marcus-tavernier",
@@ -110,6 +134,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "pascal-gro",
+      "name": "Pascal Groß",
+      "team": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Germany",
+      "goals": 6,
+      "assists": 4,
+      "penalties": 2,
+      "playedMatches": 16
+    },
+    {
       "slug": "alysson",
       "name": "Alysson",
       "team": "Aston Villa FC",
@@ -134,18 +170,6 @@
       "playedMatches": 16
     },
     {
-      "slug": "kai-havertz",
-      "name": "Kai Havertz",
-      "team": "Arsenal FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Germany",
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
-    },
-    {
       "slug": "martin-degaard",
       "name": "Martin Ødegaard",
       "team": "Arsenal FC",
@@ -155,7 +179,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "keane-lewis-potter",
@@ -194,30 +218,6 @@
       "playedMatches": 15
     },
     {
-      "slug": "pascal-gro",
-      "name": "Pascal Groß",
-      "team": "Brighton & Hove Albion FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Germany",
-      "goals": 5,
-      "assists": 4,
-      "penalties": 2,
-      "playedMatches": 15
-    },
-    {
-      "slug": "bruno-fernandes",
-      "name": "Bruno Fernandes",
-      "team": "Manchester United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Portugal",
-      "goals": 5,
-      "assists": 4,
-      "penalties": 2,
-      "playedMatches": 15
-    },
-    {
       "slug": "bryan-mbeumo",
       "name": "Bryan Mbeumo",
       "team": "Manchester United FC",
@@ -227,19 +227,19 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
-      "slug": "jean-philippe-mateta",
-      "name": "Jean-Philippe Mateta",
-      "team": "Crystal Palace FC",
+      "slug": "liam-delap",
+      "name": "Liam Delap",
+      "team": "Nottingham Forest FC",
       "league": "Premier League",
       "leagueCode": "PL",
-      "nationality": "France",
+      "nationality": "England",
       "goals": 5,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 7
+      "playedMatches": 14
     },
     {
       "slug": "raphinha",
@@ -326,6 +326,18 @@
       "playedMatches": 17
     },
     {
+      "slug": "adri-n",
+      "name": "Adrián",
+      "team": "Málaga CF",
+      "league": "La Liga",
+      "leagueCode": "PD",
+      "nationality": "Spain",
+      "goals": 9,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 13
+    },
+    {
       "slug": "georges-mikautadze",
       "name": "Georges Mikautadze",
       "team": "Villarreal CF",
@@ -347,7 +359,7 @@
       "goals": 8,
       "assists": 2,
       "penalties": 5,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "pierre-emerick-aubameyang",
@@ -395,19 +407,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 15
-    },
-    {
-      "slug": "adri-n",
-      "name": "Adrián",
-      "team": "Málaga CF",
-      "league": "La Liga",
-      "leagueCode": "PD",
-      "nationality": "Spain",
-      "goals": 7,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 16
     },
     {
       "slug": "luka-su-i",
@@ -431,7 +431,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "lex-berenguer",
@@ -479,7 +479,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "patrik-schick",
@@ -539,7 +539,7 @@
       "goals": 8,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "michael-gregoritsch",
@@ -590,6 +590,18 @@
       "playedMatches": 13
     },
     {
+      "slug": "yuito-suzuki",
+      "name": "Yuito Suzuki",
+      "team": "SC Freiburg",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Japan",
+      "goals": 7,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 13
+    },
+    {
       "slug": "felix-kalu-nmecha",
       "name": "Felix Kalu Nmecha",
       "team": "Borussia Dortmund",
@@ -600,18 +612,6 @@
       "assists": 0,
       "penalties": 0,
       "playedMatches": 13
-    },
-    {
-      "slug": "yuito-suzuki",
-      "name": "Yuito Suzuki",
-      "team": "SC Freiburg",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "Japan",
-      "goals": 6,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 12
     },
     {
       "slug": "jonathan-burkardt",
@@ -662,6 +662,18 @@
       "playedMatches": 14
     },
     {
+      "slug": "adam-daghim",
+      "name": "Adam Daghim",
+      "team": "TSG 1899 Hoffenheim",
+      "league": "Bundesliga",
+      "leagueCode": "BL1",
+      "nationality": "Denmark",
+      "goals": 5,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 14
+    },
+    {
       "slug": "sehrou-guirassy",
       "name": "Sehrou Guirassy",
       "team": "Borussia Dortmund",
@@ -683,7 +695,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "maurice-krattenmacher",
@@ -698,28 +710,16 @@
       "playedMatches": 14
     },
     {
-      "slug": "stefano-marino",
-      "name": "Stefano Marino",
-      "team": "SC Paderborn 07",
+      "slug": "adam-hlo-ek",
+      "name": "Adam Hložek",
+      "team": "TSG 1899 Hoffenheim",
       "league": "Bundesliga",
       "leagueCode": "BL1",
-      "nationality": "Germany",
-      "goals": 5,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 14
-    },
-    {
-      "slug": "francis-onyeka",
-      "name": "Francis Onyeka",
-      "team": "SV 07 Elversberg",
-      "league": "Bundesliga",
-      "leagueCode": "BL1",
-      "nationality": "Germany",
+      "nationality": "Czech Republic",
       "goals": 5,
       "assists": 1,
-      "penalties": 0,
-      "playedMatches": 12
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "slug": "donyell-malen",
@@ -740,10 +740,10 @@
       "league": "Serie A",
       "leagueCode": "SA",
       "nationality": "Portugal",
-      "goals": 12,
+      "goals": 13,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "nikola-krstovi",
@@ -887,7 +887,7 @@
       "goals": 6,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "slug": "davide-frattesi",
@@ -911,7 +911,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "slug": "gustav-isaksen",
