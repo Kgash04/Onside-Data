@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T00:27:41.618Z",
+  "lastUpdated": "2026-12-26T13:38:00.256Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -14,6 +14,18 @@
       "playedMatches": 16
     },
     {
+      "slug": "nicolas-jackson",
+      "name": "Nicolas Jackson",
+      "team": "Aston Villa FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Senegal",
+      "goals": 10,
+      "assists": 1,
+      "penalties": 0,
+      "playedMatches": 16
+    },
+    {
       "slug": "dominic-calvert-lewin",
       "name": "Dominic Calvert-Lewin",
       "team": "Leeds United FC",
@@ -23,19 +35,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 16
-    },
-    {
-      "slug": "nicolas-jackson",
-      "name": "Nicolas Jackson",
-      "team": "Aston Villa FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Senegal",
-      "goals": 9,
-      "assists": 1,
-      "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 17
     },
     {
       "slug": "harvey-barnes",
