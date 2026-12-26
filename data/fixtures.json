@@ -1,45 +1,10 @@
 {
-  "lastUpdated": "2026-12-26T12:39:54.554Z",
+  "lastUpdated": "2026-12-26T18:41:09.697Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Everton FC",
-          "awayTeam": "Sunderland AFC",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Fulham FC",
-          "awayTeam": "Brighton & Hove Albion FC",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Tottenham Hotspur FC",
-          "awayTeam": "AFC Bournemouth",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Ipswich Town FC",
-          "awayTeam": "Brentford FC",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
-        {
-          "homeTeam": "Hull City AFC",
-          "awayTeam": "Liverpool FC",
-          "utcDate": "2026-12-26T17:30:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Newcastle United FC",
           "awayTeam": "Manchester City FC",
@@ -144,6 +109,41 @@
           "utcDate": "2027-01-01T20:00:00Z",
           "matchday": 19,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Brighton & Hove Albion FC",
+          "awayTeam": "Manchester United FC",
+          "utcDate": "2027-01-02T12:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Brentford FC",
+          "awayTeam": "Crystal Palace FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Arsenal FC",
+          "awayTeam": "Ipswich Town FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Sunderland AFC",
+          "awayTeam": "Hull City AFC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Liverpool FC",
+          "awayTeam": "Coventry City FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -158,6 +158,24 @@
         },
         {
           "position": 2,
+          "team": "Brighton & Hove Albion FC",
+          "played": 17,
+          "won": 10,
+          "draw": 3,
+          "lost": 4,
+          "points": 33
+        },
+        {
+          "position": 3,
+          "team": "Liverpool FC",
+          "played": 17,
+          "won": 9,
+          "draw": 5,
+          "lost": 3,
+          "points": 32
+        },
+        {
+          "position": 4,
           "team": "Manchester City FC",
           "played": 16,
           "won": 9,
@@ -166,26 +184,8 @@
           "points": 31
         },
         {
-          "position": 3,
-          "team": "Brighton & Hove Albion FC",
-          "played": 16,
-          "won": 9,
-          "draw": 3,
-          "lost": 4,
-          "points": 30
-        },
-        {
-          "position": 4,
-          "team": "Liverpool FC",
-          "played": 16,
-          "won": 8,
-          "draw": 5,
-          "lost": 3,
-          "points": 29
-        },
-        {
           "position": 5,
-          "team": "Leeds United FC",
+          "team": "Aston Villa FC",
           "played": 17,
           "won": 7,
           "draw": 7,
@@ -194,21 +194,21 @@
         },
         {
           "position": 6,
-          "team": "Aston Villa FC",
+          "team": "Leeds United FC",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "points": 27
+        },
+        {
+          "position": 7,
+          "team": "Brentford FC",
           "played": 17,
           "won": 6,
           "draw": 8,
           "lost": 3,
           "points": 26
-        },
-        {
-          "position": 7,
-          "team": "Brentford FC",
-          "played": 16,
-          "won": 6,
-          "draw": 7,
-          "lost": 3,
-          "points": 25
         },
         {
           "position": 8,
@@ -222,10 +222,10 @@
         {
           "position": 9,
           "team": "Hull City AFC",
-          "played": 16,
+          "played": 17,
           "won": 6,
           "draw": 6,
-          "lost": 4,
+          "lost": 5,
           "points": 24
         },
         {
@@ -239,21 +239,21 @@
         },
         {
           "position": 11,
-          "team": "AFC Bournemouth",
-          "played": 16,
+          "team": "Tottenham Hotspur FC",
+          "played": 17,
           "won": 6,
           "draw": 5,
-          "lost": 5,
+          "lost": 6,
           "points": 23
         },
         {
           "position": 12,
-          "team": "Tottenham Hotspur FC",
-          "played": 16,
-          "won": 5,
+          "team": "AFC Bournemouth",
+          "played": 17,
+          "won": 6,
           "draw": 5,
           "lost": 6,
-          "points": 20
+          "points": 23
         },
         {
           "position": 13,
@@ -267,14 +267,23 @@
         {
           "position": 14,
           "team": "Everton FC",
-          "played": 16,
+          "played": 17,
           "won": 4,
           "draw": 6,
-          "lost": 6,
+          "lost": 7,
           "points": 18
         },
         {
           "position": 15,
+          "team": "Sunderland AFC",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "points": 17
+        },
+        {
+          "position": 16,
           "team": "Coventry City FC",
           "played": 16,
           "won": 5,
@@ -283,35 +292,26 @@
           "points": 16
         },
         {
-          "position": 16,
-          "team": "Sunderland AFC",
-          "played": 16,
-          "won": 3,
-          "draw": 5,
-          "lost": 8,
-          "points": 14
-        },
-        {
           "position": 17,
           "team": "Fulham FC",
-          "played": 16,
+          "played": 17,
           "won": 2,
           "draw": 7,
-          "lost": 7,
+          "lost": 8,
           "points": 13
         },
         {
           "position": 18,
-          "team": "Crystal Palace FC",
-          "played": 16,
+          "team": "Ipswich Town FC",
+          "played": 17,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 10,
-          "points": 12
+          "points": 13
         },
         {
           "position": 19,
-          "team": "Ipswich Town FC",
+          "team": "Crystal Palace FC",
           "played": 16,
           "won": 3,
           "draw": 3,
