@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T13:38:00.256Z",
+  "lastUpdated": "2026-12-26T19:02:00.427Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -71,7 +71,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "alexander-isak",
@@ -83,7 +83,7 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "bruno-fernandes",
@@ -131,7 +131,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "morgan-rogers",
@@ -155,7 +155,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "evanilson",
@@ -167,7 +167,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "martin-degaard",
@@ -191,7 +191,19 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
+    },
+    {
+      "slug": "jack-hinshelwood",
+      "name": "Jack Hinshelwood",
+      "team": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 5,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 12
     },
     {
       "slug": "jo-o-pedro",
@@ -228,18 +240,6 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 16
-    },
-    {
-      "slug": "liam-delap",
-      "name": "Liam Delap",
-      "team": "Nottingham Forest FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 5,
-      "assists": 0,
-      "penalties": 0,
-      "playedMatches": 14
     },
     {
       "slug": "raphinha",
