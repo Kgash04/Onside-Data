@@ -1,17 +1,10 @@
 {
-  "lastUpdated": "2026-12-26T18:41:09.697Z",
+  "lastUpdated": "2026-12-26T23:27:36.732Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Newcastle United FC",
-          "awayTeam": "Manchester City FC",
-          "utcDate": "2026-12-26T20:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Coventry City FC",
           "awayTeam": "Chelsea FC",
@@ -144,6 +137,13 @@
           "utcDate": "2027-01-02T15:00:00Z",
           "matchday": 19,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Nottingham Forest FC",
+          "awayTeam": "Fulham FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -158,6 +158,15 @@
         },
         {
           "position": 2,
+          "team": "Manchester City FC",
+          "played": 17,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "points": 34
+        },
+        {
+          "position": 3,
           "team": "Brighton & Hove Albion FC",
           "played": 17,
           "won": 10,
@@ -166,22 +175,13 @@
           "points": 33
         },
         {
-          "position": 3,
+          "position": 4,
           "team": "Liverpool FC",
           "played": 17,
-          "won": 9,
-          "draw": 5,
+          "won": 8,
+          "draw": 6,
           "lost": 3,
-          "points": 32
-        },
-        {
-          "position": 4,
-          "team": "Manchester City FC",
-          "played": 16,
-          "won": 9,
-          "draw": 4,
-          "lost": 3,
-          "points": 31
+          "points": 30
         },
         {
           "position": 5,
@@ -212,21 +212,21 @@
         },
         {
           "position": 8,
-          "team": "Newcastle United FC",
-          "played": 16,
-          "won": 7,
-          "draw": 4,
-          "lost": 5,
+          "team": "Hull City AFC",
+          "played": 17,
+          "won": 6,
+          "draw": 7,
+          "lost": 4,
           "points": 25
         },
         {
           "position": 9,
-          "team": "Hull City AFC",
+          "team": "Newcastle United FC",
           "played": 17,
-          "won": 6,
-          "draw": 6,
-          "lost": 5,
-          "points": 24
+          "won": 7,
+          "draw": 4,
+          "lost": 6,
+          "points": 25
         },
         {
           "position": 10,
