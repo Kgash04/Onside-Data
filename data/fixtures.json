@@ -1,17 +1,10 @@
 {
-  "lastUpdated": "2026-12-25T23:46:24.888Z",
+  "lastUpdated": "2026-12-26T12:39:54.554Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Aston Villa FC",
-          "awayTeam": "Leeds United FC",
-          "utcDate": "2026-12-26T12:30:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Everton FC",
           "awayTeam": "Sunderland AFC",
@@ -144,6 +137,13 @@
           "utcDate": "2026-12-30T20:15:00Z",
           "matchday": 18,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Leeds United FC",
+          "awayTeam": "Everton FC",
+          "utcDate": "2027-01-01T20:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
@@ -186,24 +186,24 @@
         {
           "position": 5,
           "team": "Leeds United FC",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 6,
+          "draw": 7,
           "lost": 3,
-          "points": 27
+          "points": 28
         },
         {
           "position": 6,
-          "team": "Brentford FC",
-          "played": 16,
+          "team": "Aston Villa FC",
+          "played": 17,
           "won": 6,
-          "draw": 7,
+          "draw": 8,
           "lost": 3,
-          "points": 25
+          "points": 26
         },
         {
           "position": 7,
-          "team": "Aston Villa FC",
+          "team": "Brentford FC",
           "played": 16,
           "won": 6,
           "draw": 7,
