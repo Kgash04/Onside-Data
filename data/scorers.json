@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T13:51:48.521Z",
+  "lastUpdated": "2026-12-27T19:02:22.895Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -36,6 +36,18 @@
       "assists": 2,
       "penalties": 1,
       "playedMatches": 17
+    },
+    {
+      "slug": "jo-o-pedro",
+      "name": "João Pedro",
+      "team": "Chelsea FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Brazil",
+      "goals": 8,
+      "assists": 3,
+      "penalties": 0,
+      "playedMatches": 8
     },
     {
       "slug": "harvey-barnes",
@@ -93,9 +105,9 @@
       "leagueCode": "PL",
       "nationality": "Portugal",
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "penalties": 3,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "oliver-mcburnie",
@@ -119,7 +131,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "marcus-tavernier",
@@ -141,7 +153,7 @@
       "leagueCode": "PL",
       "nationality": "England",
       "goals": 6,
-      "assists": 2,
+      "assists": 3,
       "penalties": 0,
       "playedMatches": 17
     },
@@ -179,7 +191,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "keane-lewis-potter",
@@ -206,18 +218,6 @@
       "playedMatches": 12
     },
     {
-      "slug": "jo-o-pedro",
-      "name": "João Pedro",
-      "team": "Chelsea FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Brazil",
-      "goals": 5,
-      "assists": 3,
-      "penalties": 0,
-      "playedMatches": 8
-    },
-    {
       "slug": "rayan-cherki",
       "name": "Rayan Cherki",
       "team": "Manchester City FC",
@@ -239,7 +239,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "raphinha",
