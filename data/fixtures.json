@@ -1,17 +1,10 @@
 {
-  "lastUpdated": "2026-12-27T18:44:53.348Z",
+  "lastUpdated": "2026-12-27T23:34:07.391Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
       "fixtures": [
-        {
-          "homeTeam": "Crystal Palace FC",
-          "awayTeam": "Arsenal FC",
-          "utcDate": "2026-12-27T19:00:00Z",
-          "matchday": 17,
-          "status": "TIMED"
-        },
         {
           "homeTeam": "Hull City AFC",
           "awayTeam": "Leeds United FC",
@@ -144,17 +137,24 @@
           "utcDate": "2027-01-03T14:00:00Z",
           "matchday": 19,
           "status": "TIMED"
+        },
+        {
+          "homeTeam": "Manchester City FC",
+          "awayTeam": "Tottenham Hotspur FC",
+          "utcDate": "2027-01-03T16:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
         }
       ],
       "standings": [
         {
           "position": 1,
           "team": "Arsenal FC",
-          "played": 16,
+          "played": 17,
           "won": 11,
-          "draw": 4,
+          "draw": 5,
           "lost": 1,
-          "points": 37
+          "points": 38
         },
         {
           "position": 2,
@@ -311,7 +311,7 @@
         },
         {
           "position": 19,
-          "team": "Ipswich Town FC",
+          "team": "Crystal Palace FC",
           "played": 17,
           "won": 3,
           "draw": 4,
@@ -320,12 +320,12 @@
         },
         {
           "position": 20,
-          "team": "Crystal Palace FC",
-          "played": 16,
+          "team": "Ipswich Town FC",
+          "played": 17,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 10,
-          "points": 12
+          "points": 13
         }
       ]
     },
