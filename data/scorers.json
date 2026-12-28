@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T19:02:22.895Z",
+  "lastUpdated": "2026-12-28T00:10:05.707Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -74,6 +74,18 @@
       "playedMatches": 15
     },
     {
+      "slug": "kai-havertz",
+      "name": "Kai Havertz",
+      "team": "Arsenal FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Germany",
+      "goals": 7,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 17
+    },
+    {
       "slug": "thierno-barry",
       "name": "Thierno Barry",
       "team": "Everton FC",
@@ -120,18 +132,6 @@
       "assists": 3,
       "penalties": 3,
       "playedMatches": 14
-    },
-    {
-      "slug": "kai-havertz",
-      "name": "Kai Havertz",
-      "team": "Arsenal FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Germany",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 17
     },
     {
       "slug": "marcus-tavernier",
@@ -189,7 +189,7 @@
       "leagueCode": "PL",
       "nationality": "Norway",
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
       "playedMatches": 17
     },
