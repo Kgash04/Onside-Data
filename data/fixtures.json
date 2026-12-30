@@ -1,10 +1,151 @@
 {
-  "lastUpdated": "2026-12-30T01:14:44.735Z",
+  "lastUpdated": "2026-12-30T13:52:19.735Z",
   "competitions": {
     "PL": {
       "code": "PL",
       "name": "Premier League",
-      "fixtures": [],
+      "fixtures": [
+        {
+          "homeTeam": "Fulham FC",
+          "awayTeam": "Arsenal FC",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Coventry City FC",
+          "awayTeam": "Brentford FC",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Newcastle United FC",
+          "awayTeam": "Nottingham Forest FC",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Manchester United FC",
+          "awayTeam": "Sunderland AFC",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Crystal Palace FC",
+          "awayTeam": "AFC Bournemouth",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Aston Villa FC",
+          "awayTeam": "Liverpool FC",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Ipswich Town FC",
+          "awayTeam": "Chelsea FC",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "matchday": 18,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Leeds United FC",
+          "awayTeam": "Everton FC",
+          "utcDate": "2027-01-01T20:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Brighton & Hove Albion FC",
+          "awayTeam": "Manchester United FC",
+          "utcDate": "2027-01-02T12:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Brentford FC",
+          "awayTeam": "Crystal Palace FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Arsenal FC",
+          "awayTeam": "Ipswich Town FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Sunderland AFC",
+          "awayTeam": "Hull City AFC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Liverpool FC",
+          "awayTeam": "Coventry City FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Nottingham Forest FC",
+          "awayTeam": "Fulham FC",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "AFC Bournemouth",
+          "awayTeam": "Aston Villa FC",
+          "utcDate": "2027-01-02T17:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Chelsea FC",
+          "awayTeam": "Newcastle United FC",
+          "utcDate": "2027-01-03T14:00:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Manchester City FC",
+          "awayTeam": "Tottenham Hotspur FC",
+          "utcDate": "2027-01-03T16:30:00Z",
+          "matchday": 19,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Arsenal FC",
+          "awayTeam": "Brentford FC",
+          "utcDate": "2027-01-05T19:30:00Z",
+          "matchday": 20,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Brighton & Hove Albion FC",
+          "awayTeam": "AFC Bournemouth",
+          "utcDate": "2027-01-05T19:30:00Z",
+          "matchday": 20,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Nottingham Forest FC",
+          "awayTeam": "Hull City AFC",
+          "utcDate": "2027-01-05T19:30:00Z",
+          "matchday": 20,
+          "status": "TIMED"
+        }
+      ],
       "standings": [
         {
           "position": 1,
@@ -519,7 +660,148 @@
     "BL1": {
       "code": "BL1",
       "name": "Bundesliga",
-      "fixtures": [],
+      "fixtures": [
+        {
+          "homeTeam": "Borussia Dortmund",
+          "awayTeam": "1. FSV Mainz 05",
+          "utcDate": "2027-01-08T19:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "VfB Stuttgart",
+          "awayTeam": "FC Augsburg",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "1. FC Köln",
+          "awayTeam": "SC Freiburg",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Eintracht Frankfurt",
+          "awayTeam": "FC Schalke 04",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "TSG 1899 Hoffenheim",
+          "awayTeam": "SV 07 Elversberg",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SC Paderborn 07",
+          "awayTeam": "RB Leipzig",
+          "utcDate": "2027-01-09T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Borussia Mönchengladbach",
+          "awayTeam": "FC Bayern München",
+          "utcDate": "2027-01-09T17:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SV Werder Bremen",
+          "awayTeam": "1. FC Union Berlin",
+          "utcDate": "2027-01-10T14:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "Hamburger SV",
+          "awayTeam": "Bayer 04 Leverkusen",
+          "utcDate": "2027-01-10T16:30:00Z",
+          "matchday": 15,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "RB Leipzig",
+          "awayTeam": "VfB Stuttgart",
+          "utcDate": "2027-01-12T17:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "1. FSV Mainz 05",
+          "awayTeam": "TSG 1899 Hoffenheim",
+          "utcDate": "2027-01-12T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Augsburg",
+          "awayTeam": "Borussia Mönchengladbach",
+          "utcDate": "2027-01-12T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "1. FC Köln",
+          "awayTeam": "Borussia Dortmund",
+          "utcDate": "2027-01-12T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SV 07 Elversberg",
+          "awayTeam": "Eintracht Frankfurt",
+          "utcDate": "2027-01-13T17:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SC Freiburg",
+          "awayTeam": "Hamburger SV",
+          "utcDate": "2027-01-13T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "1. FC Union Berlin",
+          "awayTeam": "SC Paderborn 07",
+          "utcDate": "2027-01-13T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Bayern München",
+          "awayTeam": "Bayer 04 Leverkusen",
+          "utcDate": "2027-01-13T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "FC Schalke 04",
+          "awayTeam": "SV Werder Bremen",
+          "utcDate": "2027-01-14T19:30:00Z",
+          "matchday": 16,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "VfB Stuttgart",
+          "awayTeam": "1. FSV Mainz 05",
+          "utcDate": "2027-01-15T19:30:00Z",
+          "matchday": 17,
+          "status": "TIMED"
+        },
+        {
+          "homeTeam": "SC Paderborn 07",
+          "awayTeam": "1. FC Köln",
+          "utcDate": "2027-01-16T14:30:00Z",
+          "matchday": 17,
+          "status": "TIMED"
+        }
+      ],
       "standings": [
         {
           "position": 1,
@@ -1468,7 +1750,332 @@
           "status": "TIMED"
         }
       ],
-      "standings": []
+      "standings": [
+        {
+          "position": 1,
+          "team": "Real Madrid CF",
+          "played": 6,
+          "won": 6,
+          "draw": 0,
+          "lost": 0,
+          "points": 18
+        },
+        {
+          "position": 2,
+          "team": "FC Barcelona",
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "points": 15
+        },
+        {
+          "position": 3,
+          "team": "Paris Saint-Germain FC",
+          "played": 6,
+          "won": 4,
+          "draw": 2,
+          "lost": 0,
+          "points": 14
+        },
+        {
+          "position": 4,
+          "team": "Como 1907",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "points": 13
+        },
+        {
+          "position": 5,
+          "team": "Real Betis Balompié",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "points": 13
+        },
+        {
+          "position": 6,
+          "team": "Borussia Dortmund",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "points": 13
+        },
+        {
+          "position": 7,
+          "team": "Liverpool FC",
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "points": 12
+        },
+        {
+          "position": 8,
+          "team": "Sporting Clube de Portugal",
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "points": 11
+        },
+        {
+          "position": 9,
+          "team": "Arsenal FC",
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "points": 11
+        },
+        {
+          "position": 10,
+          "team": "Aston Villa FC",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "points": 10
+        },
+        {
+          "position": 11,
+          "team": "Manchester City FC",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "points": 10
+        },
+        {
+          "position": 12,
+          "team": "Galatasaray SK",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "points": 10
+        },
+        {
+          "position": 13,
+          "team": "FC Internazionale Milano",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
+          "position": 14,
+          "team": "FC Porto",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
+          "position": 15,
+          "team": "Club Brugge KV",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
+          "position": 16,
+          "team": "Villarreal CF",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9
+        },
+        {
+          "position": 17,
+          "team": "Fenerbahçe SK",
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "points": 9
+        },
+        {
+          "position": 18,
+          "team": "FC Bayern München",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "points": 8
+        },
+        {
+          "position": 19,
+          "team": "Club Atlético de Madrid",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "points": 8
+        },
+        {
+          "position": 20,
+          "team": "Manchester United FC",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "points": 8
+        },
+        {
+          "position": 21,
+          "team": "FK Shakhtar Donetsk",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 22,
+          "team": "VfB Stuttgart",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 22,
+          "team": "LASK Linz",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 24,
+          "team": "Viking FK",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 25,
+          "team": "RB Leipzig",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 25,
+          "team": "SSC Napoli",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 25,
+          "team": "Lille OSC",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 28,
+          "team": "FK Bodø/Glimt",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7
+        },
+        {
+          "position": 29,
+          "team": "AS Roma",
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "points": 6
+        },
+        {
+          "position": 30,
+          "team": "Racing Club de Lens",
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "points": 6
+        },
+        {
+          "position": 31,
+          "team": "PSV",
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "points": 5
+        },
+        {
+          "position": 32,
+          "team": "SK Slavia Praha",
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "points": 4
+        },
+        {
+          "position": 33,
+          "team": "PAE AEK",
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "points": 4
+        },
+        {
+          "position": 34,
+          "team": "Feyenoord Rotterdam",
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "points": 3
+        },
+        {
+          "position": 35,
+          "team": "Sabah FK",
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "points": 3
+        },
+        {
+          "position": 36,
+          "team": "ŠK Slovan Bratislava",
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "points": 0
+        }
+      ]
     }
   }
 }
