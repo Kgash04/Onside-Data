@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:21:48.885Z",
+  "lastUpdated": "2026-12-30T01:29:37.412Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -11,7 +11,19 @@
       "goals": 16,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 17
+      "playedMatches": 18
+    },
+    {
+      "slug": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 10,
+      "assists": 2,
+      "penalties": 2,
+      "playedMatches": 18
     },
     {
       "slug": "nicolas-jackson",
@@ -24,18 +36,6 @@
       "assists": 1,
       "penalties": 0,
       "playedMatches": 16
-    },
-    {
-      "slug": "dominic-calvert-lewin",
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 9,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 17
     },
     {
       "slug": "jo-o-pedro",
@@ -95,7 +95,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "alexander-isak",
@@ -165,9 +165,21 @@
       "leagueCode": "PL",
       "nationality": "Germany",
       "goals": 6,
-      "assists": 4,
+      "assists": 5,
       "penalties": 2,
-      "playedMatches": 17
+      "playedMatches": 18
+    },
+    {
+      "slug": "charalampos-kostoulas",
+      "name": "Charalampos Kostoulas",
+      "team": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "Greece",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 0,
+      "playedMatches": 18
     },
     {
       "slug": "evanilson",
@@ -215,7 +227,7 @@
       "goals": 5,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "slug": "rayan-cherki",
@@ -226,18 +238,6 @@
       "nationality": "France",
       "goals": 5,
       "assists": 2,
-      "penalties": 0,
-      "playedMatches": 16
-    },
-    {
-      "slug": "bryan-mbeumo",
-      "name": "Bryan Mbeumo",
-      "team": "Manchester United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Cameroon",
-      "goals": 5,
-      "assists": 1,
       "penalties": 0,
       "playedMatches": 17
     },
