@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T14:39:35.692Z",
+  "lastUpdated": "2026-12-31T01:16:28.625Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -26,6 +26,18 @@
       "playedMatches": 18
     },
     {
+      "slug": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "team": "Newcastle United FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 10,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 18
+    },
+    {
       "slug": "nicolas-jackson",
       "name": "Nicolas Jackson",
       "team": "Aston Villa FC",
@@ -35,7 +47,7 @@
       "goals": 10,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "slug": "jo-o-pedro",
@@ -44,22 +56,22 @@
       "league": "Premier League",
       "leagueCode": "PL",
       "nationality": "Brazil",
-      "goals": 8,
+      "goals": 9,
       "assists": 3,
       "penalties": 0,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
-      "slug": "harvey-barnes",
-      "name": "Harvey Barnes",
-      "team": "Newcastle United FC",
+      "slug": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "team": "Manchester United FC",
       "league": "Premier League",
       "leagueCode": "PL",
-      "nationality": "England",
+      "nationality": "Portugal",
       "goals": 8,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 17
+      "assists": 5,
+      "penalties": 3,
+      "playedMatches": 18
     },
     {
       "slug": "alysson",
@@ -71,7 +83,7 @@
       "goals": 8,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "slug": "kai-havertz",
@@ -81,9 +93,9 @@
       "leagueCode": "PL",
       "nationality": "Germany",
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "thierno-barry",
@@ -98,6 +110,18 @@
       "playedMatches": 18
     },
     {
+      "slug": "morgan-rogers",
+      "name": "Morgan Rogers",
+      "team": "Chelsea FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 7,
+      "assists": 4,
+      "penalties": 0,
+      "playedMatches": 18
+    },
+    {
       "slug": "alexander-isak",
       "name": "Alexander Isak",
       "team": "Liverpool FC",
@@ -107,18 +131,6 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0,
-      "playedMatches": 16
-    },
-    {
-      "slug": "bruno-fernandes",
-      "name": "Bruno Fernandes",
-      "team": "Manchester United FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "Portugal",
-      "goals": 7,
-      "assists": 5,
-      "penalties": 3,
       "playedMatches": 17
     },
     {
@@ -143,19 +155,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 17
-    },
-    {
-      "slug": "morgan-rogers",
-      "name": "Morgan Rogers",
-      "team": "Chelsea FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "England",
-      "goals": 6,
-      "assists": 3,
-      "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "pascal-gro",
@@ -168,6 +168,18 @@
       "assists": 5,
       "penalties": 2,
       "playedMatches": 18
+    },
+    {
+      "slug": "liam-delap",
+      "name": "Liam Delap",
+      "team": "Nottingham Forest FC",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "nationality": "England",
+      "goals": 6,
+      "assists": 0,
+      "penalties": 0,
+      "playedMatches": 16
     },
     {
       "slug": "charalampos-kostoulas",
@@ -191,7 +203,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "martin-degaard",
@@ -203,7 +215,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "keane-lewis-potter",
@@ -215,7 +227,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 0,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "slug": "jack-hinshelwood",
@@ -228,18 +240,6 @@
       "assists": 0,
       "penalties": 0,
       "playedMatches": 13
-    },
-    {
-      "slug": "rayan-cherki",
-      "name": "Rayan Cherki",
-      "team": "Manchester City FC",
-      "league": "Premier League",
-      "leagueCode": "PL",
-      "nationality": "France",
-      "goals": 5,
-      "assists": 2,
-      "penalties": 0,
-      "playedMatches": 17
     },
     {
       "slug": "raphinha",
