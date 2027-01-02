@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:43:05.627Z",
+  "lastUpdated": "2027-01-02T01:07:07.050Z",
   "competitions": {
     "PL": {
       "code": "PL",
@@ -176,21 +176,21 @@
         },
         {
           "position": 4,
+          "team": "Leeds United FC",
+          "played": 19,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "points": 33
+        },
+        {
+          "position": 5,
           "team": "Liverpool FC",
           "played": 18,
           "won": 9,
           "draw": 6,
           "lost": 3,
           "points": 33
-        },
-        {
-          "position": 5,
-          "team": "Leeds United FC",
-          "played": 18,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "points": 30
         },
         {
           "position": 6,
@@ -267,10 +267,10 @@
         {
           "position": 14,
           "team": "Everton FC",
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 7,
-          "lost": 7,
+          "lost": 8,
           "points": 19
         },
         {
