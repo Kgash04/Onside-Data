@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T15:17:13.172Z",
+  "lastUpdated": "2027-01-02T01:29:55.021Z",
   "players": [
     {
       "slug": "erling-haaland",
@@ -20,10 +20,10 @@
       "league": "Premier League",
       "leagueCode": "PL",
       "nationality": "England",
-      "goals": 10,
-      "assists": 2,
+      "goals": 11,
+      "assists": 3,
       "penalties": 2,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "slug": "harvey-barnes",
@@ -107,7 +107,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 0,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "slug": "morgan-rogers",
